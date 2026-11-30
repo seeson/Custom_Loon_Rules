@@ -1,10 +1,10 @@
 # NAME: category-flight-simulator
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-11-29 11:24:54
-# TOTAL: 79
+# UPDATED: 2026-11-30 11:52:22
+# TOTAL: 81
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 77
+# DOMAIN-SUFFIX: 79
 
 DOMAIN,fsdt.virtuali.s3.amazonaws.com
 DOMAIN,flightsimulator.azureedge.net
@@ -12,6 +12,8 @@ DOMAIN-SUFFIX,beyondatc.app
 DOMAIN-SUFFIX,beyondatc.net
 DOMAIN-SUFFIX,fsdreamteam.com
 DOMAIN-SUFFIX,virtualisoftware.com
+DOMAIN-SUFFIX,flightfactor.aero
+DOMAIN-SUFFIX,x-updater.com
 DOMAIN-SUFFIX,hifisimtech.com
 DOMAIN-SUFFIX,infiniteflight.com
 DOMAIN-SUFFIX,infiniteflight.live
