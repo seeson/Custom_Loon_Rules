@@ -1,7 +1,7 @@
 # NAME: category-anticensorship
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-11-30 11:52:05
+# UPDATED: 2026-12-01 19:22:48
 # TOTAL: 128
 # DOMAIN: 6
 # DOMAIN-SUFFIX: 122
@@ -76,7 +76,14 @@ DOMAIN-SUFFIX,wgtunnel.com
 DOMAIN-SUFFIX,ahmia.fi
 DOMAIN-SUFFIX,fteproxy.org
 DOMAIN-SUFFIX,zeronet.io
-DOMAIN-SUFFIX,torproject.org
+DOMAIN-SUFFIX,haveibeenpwned.com
+DOMAIN-SUFFIX,pwnedpasswords.com
+DOMAIN-SUFFIX,v2ray.com
+DOMAIN-SUFFIX,v2ray.cool
+DOMAIN-SUFFIX,v2fly.org
+DOMAIN-SUFFIX,opengw.net
+DOMAIN-SUFFIX,vpngate.jp
+DOMAIN-SUFFIX,vpngate.net
 DOMAIN-SUFFIX,docs.rw
 DOMAIN-SUFFIX,log.rw
 DOMAIN-SUFFIX,remna.dev
@@ -95,26 +102,21 @@ DOMAIN-SUFFIX,4everland.io
 DOMAIN-SUFFIX,c4rex.co
 DOMAIN-SUFFIX,ipfs.io
 DOMAIN-SUFFIX,ipfs.tech
+DOMAIN-SUFFIX,citizenlab.ca
+DOMAIN-SUFFIX,citizenlab.org
 DOMAIN-SUFFIX,getlantern.org
 DOMAIN-SUFFIX,lantern.io
-DOMAIN-SUFFIX,paskoocheh.com
-DOMAIN-SUFFIX,softether.org
-DOMAIN-SUFFIX,pwnedpasswords.com
-DOMAIN-SUFFIX,haveibeenpwned.com
 DOMAIN-SUFFIX,wikiunblocked.org
 DOMAIN-SUFFIX,pao-pao.net
 DOMAIN-SUFFIX,manyvoices.news
+DOMAIN-SUFFIX,greatfirevpn.com
+DOMAIN-SUFFIX,greatfire.org
+DOMAIN-SUFFIX,paskoocheh.com
+DOMAIN-SUFFIX,softether.org
 DOMAIN-SUFFIX,softether-download.com
-DOMAIN-SUFFIX,v2ray.com
-DOMAIN-SUFFIX,v2ray.cool
-DOMAIN-SUFFIX,v2fly.org
-DOMAIN-SUFFIX,opengw.net
-DOMAIN-SUFFIX,vpngate.jp
-DOMAIN-SUFFIX,vpngate.net
+DOMAIN-SUFFIX,torproject.org
 DOMAIN-SUFFIX,ceno.app
 DOMAIN-SUFFIX,censorship.no
-DOMAIN-SUFFIX,citizenlab.ca
-DOMAIN-SUFFIX,citizenlab.org
 DOMAIN-SUFFIX,epicbrowser.com
 DOMAIN-SUFFIX,applecensorship.com
 DOMAIN-SUFFIX,freebrowser.org
@@ -123,8 +125,6 @@ DOMAIN-SUFFIX,freeweibo.com
 DOMAIN-SUFFIX,freezhihu.org
 DOMAIN-SUFFIX,googlecensorship.org
 DOMAIN-SUFFIX,googleplaycensorship.com
-DOMAIN-SUFFIX,greatfire.org
-DOMAIN-SUFFIX,greatfirevpn.com
 DOMAIN-SUFFIX,ipfs.eternum.io
 DOMAIN-SUFFIX,ipfs.lain.la
 DOMAIN-SUFFIX,ipfs.fleek.co

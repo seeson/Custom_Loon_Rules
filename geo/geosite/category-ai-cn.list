@@ -1,18 +1,18 @@
 # NAME: category-ai-cn
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-11-30 11:52:05
-# TOTAL: 129
+# UPDATED: 2026-12-01 19:22:47
+# TOTAL: 133
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 127
+# DOMAIN-SUFFIX: 131
 
 DOMAIN,cueme-api.quark.cn
 DOMAIN,ai.zhaomi.cn
-DOMAIN-SUFFIX,xiaohuanxiong.com
-DOMAIN-SUFFIX,zhiexa.com
+DOMAIN-SUFFIX,sensenova.cn
+DOMAIN-SUFFIX,liblib.art
 DOMAIN-SUFFIX,liblib.tv
 DOMAIN-SUFFIX,rwkv.cn
-DOMAIN-SUFFIX,rwkv.com
+DOMAIN-SUFFIX,sensetime.com
 DOMAIN-SUFFIX,tapnow.top
 DOMAIN-SUFFIX,xiaomimimo.com
 DOMAIN-SUFFIX,qianwen.com
@@ -23,7 +23,7 @@ DOMAIN-SUFFIX,xiaoaiassist.com
 DOMAIN-SUFFIX,tongyi.com
 DOMAIN-SUFFIX,antafu.com
 DOMAIN-SUFFIX,antaq.com
-DOMAIN-SUFFIX,skillhub.cn
+DOMAIN-SUFFIX,aorizon.cn
 DOMAIN-SUFFIX,happyhorse.cn
 DOMAIN-SUFFIX,happyshrimp.cn
 DOMAIN-SUFFIX,sleeplesshorizon.cn
@@ -34,7 +34,7 @@ DOMAIN-SUFFIX,mcpworld.com
 DOMAIN-SUFFIX,tiangong.cn
 DOMAIN-SUFFIX,bigmodel.cn
 DOMAIN-SUFFIX,chatglm.cn
-DOMAIN-SUFFIX,z.ai
+DOMAIN-SUFFIX,xiaohuanxiong.com
 DOMAIN-SUFFIX,zhipuai.cn
 DOMAIN-SUFFIX,zhipucn.com
 DOMAIN-SUFFIX,kimi.com
@@ -43,11 +43,15 @@ DOMAIN-SUFFIX,yoma.cn
 DOMAIN-SUFFIX,hailuoai.com
 DOMAIN-SUFFIX,minimaxi.com
 DOMAIN-SUFFIX,xingyeai.com
+DOMAIN-SUFFIX,chatterfly.cn
+DOMAIN-SUFFIX,trae.guru
+DOMAIN-SUFFIX,chatterflycdn.com
 DOMAIN-SUFFIX,codebuddy.cn
 DOMAIN-SUFFIX,workbuddy.cn
-DOMAIN-SUFFIX,trae.guru
+DOMAIN-SUFFIX,workbuddy.host
 DOMAIN-SUFFIX,trae.cn
 DOMAIN-SUFFIX,tcwqqdy.guru
+DOMAIN-SUFFIX,mcprev.cn
 DOMAIN-SUFFIX,baichuan-ai.com
 DOMAIN-SUFFIX,nia-teams.com
 DOMAIN-SUFFIX,cueme.cn
@@ -68,13 +72,13 @@ DOMAIN-SUFFIX,senseaudio.cn
 DOMAIN-SUFFIX,senseavatar.com
 DOMAIN-SUFFIX,sensecore.cn
 DOMAIN-SUFFIX,sensefoundry.cn
-DOMAIN-SUFFIX,sensenova.cn
-DOMAIN-SUFFIX,sensetime.com
+DOMAIN-SUFFIX,rwkv.com
 DOMAIN-SUFFIX,liblib.cloud
-DOMAIN-SUFFIX,liblib.art
-DOMAIN-SUFFIX,aorizon.cn
-DOMAIN-SUFFIX,safeskill.cn
+DOMAIN-SUFFIX,z.ai
 DOMAIN-SUFFIX,clawhub-mirror.com
+DOMAIN-SUFFIX,skillhub.cn
+DOMAIN-SUFFIX,safeskill.cn
+DOMAIN-SUFFIX,zhiexa.com
 DOMAIN-SUFFIX,linka2a.net
 DOMAIN-SUFFIX,yzsgo.com
 DOMAIN-SUFFIX,shunjing.xin
@@ -125,10 +129,10 @@ DOMAIN-SUFFIX,marscode.cn
 DOMAIN-SUFFIX,mcbaas.work
 DOMAIN-SUFFIX,mcdemo.show
 DOMAIN-SUFFIX,mchost.guru
-DOMAIN-SUFFIX,mcprev.cn
 DOMAIN-SUFFIX,yuanqi.tencent.com
 DOMAIN-SUFFIX,yuanbao.tencent.com
 DOMAIN-SUFFIX,hunyuan.tencent.com
+DOMAIN-SUFFIX,chatterfly.tencent.com
 DOMAIN-SUFFIX,xinghuo.xfyun.cn
 DOMAIN-SUFFIX,marscode.com.cn
 DOMAIN-SUFFIX,trae.com.cn
