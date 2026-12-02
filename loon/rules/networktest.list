@@ -3,9 +3,8 @@
 # REPO: https://github.com/seeson/Custom_Loon_Rules
 # UPDATED: 2025-09-16 04:24:31 CST
 # DOMAIN: 112
-# DOMAIN-KEYWORD: 1
 # DOMAIN-SUFFIX: 1847
-# TOTAL: 1960
+# TOTAL: 1959
 
 DOMAIN,2ip.kamensky-lab.ru
 DOMAIN,2ip.telecom24.link
@@ -1966,4 +1965,3 @@ DOMAIN-SUFFIX,yourip.top
 DOMAIN-SUFFIX,yourip.us
 DOMAIN-SUFFIX,yournetspeed.com
 DOMAIN-SUFFIX,zistiip.sk
-DOMAIN-KEYWORD,speedtest
