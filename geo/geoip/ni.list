@@ -1,9 +1,9 @@
 # NAME: ni
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-03 01:57:41
-# TOTAL: 292
-# IP-CIDR: 292
+# UPDATED: 2026-12-04 05:57:13
+# TOTAL: 293
+# IP-CIDR: 293
 
 IP-CIDR,8.243.238.82/31
 IP-CIDR,8.243.238.184/31
@@ -297,3 +297,4 @@ IP-CIDR,2a0e:ec05:b940::/42
 IP-CIDR,2a0e:ec05:b980::/41
 IP-CIDR,2a0e:ec05:ba00::/40
 IP-CIDR,2a0e:ec05:bb00::/42
+IP-CIDR,2a13:9500:1e4:7b::/64

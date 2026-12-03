@@ -1,9 +1,9 @@
 # NAME: vu
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-03 01:57:51
-# TOTAL: 292
-# IP-CIDR: 292
+# UPDATED: 2026-12-04 05:57:37
+# TOTAL: 293
+# IP-CIDR: 293
 
 IP-CIDR,14.137.37.0/24
 IP-CIDR,14.137.43.0/24
@@ -297,3 +297,4 @@ IP-CIDR,2a09:bac4:1780::/45
 IP-CIDR,2a09:bac5:d470::/45
 IP-CIDR,2a09:bac6:d470::/45
 IP-CIDR,2a0b:4e07:3:5480::/60
+IP-CIDR,2a13:9500:1e4:3ab::/64

@@ -1,9 +1,9 @@
 # NAME: bf
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-03 01:57:22
-# TOTAL: 259
-# IP-CIDR: 259
+# UPDATED: 2026-12-04 05:56:30
+# TOTAL: 260
+# IP-CIDR: 260
 
 IP-CIDR,5.62.60.57/32
 IP-CIDR,5.62.60.58/31
@@ -243,6 +243,7 @@ IP-CIDR,2a09:bac4:10a0::/45
 IP-CIDR,2a09:bac5:4e8::/45
 IP-CIDR,2a09:bac6:4e8::/45
 IP-CIDR,2a0b:4e07:3:8540::/60
+IP-CIDR,2a13:9500:1e4:3d5::/64
 IP-CIDR,2c0f:ca0::/32
 IP-CIDR,2c0f:1a40::/32
 IP-CIDR,2c0f:1c40::/32

@@ -1,13 +1,13 @@
 # NAME: category-telemetry@cn
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-03 01:57:19
+# UPDATED: 2026-12-04 05:56:21
 # TOTAL: 5
 # DOMAIN: 3
 # DOMAIN-SUFFIX: 2
 
-DOMAIN-SUFFIX,cloudflareinsights-cn.com
 DOMAIN,crashlyticsreports-pa.googleapis.com
 DOMAIN,firebase-settings.crashlytics.com
 DOMAIN,update.crashlytics.com
+DOMAIN-SUFFIX,cloudflareinsights-cn.com
 DOMAIN-SUFFIX,cloudflareinsights-cn.com

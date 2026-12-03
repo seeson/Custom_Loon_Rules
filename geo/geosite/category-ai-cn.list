@@ -1,7 +1,7 @@
 # NAME: category-ai-cn
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-03 01:56:55
+# UPDATED: 2026-12-04 05:55:39
 # TOTAL: 133
 # DOMAIN: 2
 # DOMAIN-SUFFIX: 131
@@ -14,12 +14,12 @@ DOMAIN-SUFFIX,liblib.tv
 DOMAIN-SUFFIX,rwkv.cn
 DOMAIN-SUFFIX,sensetime.com
 DOMAIN-SUFFIX,tapnow.top
-DOMAIN-SUFFIX,xiaomimimo.com
+DOMAIN-SUFFIX,yoma.cn
 DOMAIN-SUFFIX,qianwen.com
 DOMAIN-SUFFIX,qianwenai.com
 DOMAIN-SUFFIX,qwen.ai
 DOMAIN-SUFFIX,qwenlm.ai
-DOMAIN-SUFFIX,xiaoaiassist.com
+DOMAIN-SUFFIX,trae.guru
 DOMAIN-SUFFIX,tongyi.com
 DOMAIN-SUFFIX,antafu.com
 DOMAIN-SUFFIX,antaq.com
@@ -27,7 +27,7 @@ DOMAIN-SUFFIX,aorizon.cn
 DOMAIN-SUFFIX,happyhorse.cn
 DOMAIN-SUFFIX,happyshrimp.cn
 DOMAIN-SUFFIX,sleeplesshorizon.cn
-DOMAIN-SUFFIX,miaibox.com
+DOMAIN-SUFFIX,trae.cn
 DOMAIN-SUFFIX,dumate.cn
 DOMAIN-SUFFIX,miaoda.cn
 DOMAIN-SUFFIX,mcpworld.com
@@ -39,19 +39,19 @@ DOMAIN-SUFFIX,zhipuai.cn
 DOMAIN-SUFFIX,zhipucn.com
 DOMAIN-SUFFIX,kimi.com
 DOMAIN-SUFFIX,moonshot.cn
-DOMAIN-SUFFIX,yoma.cn
+DOMAIN-SUFFIX,tcwqqdy.guru
 DOMAIN-SUFFIX,hailuoai.com
 DOMAIN-SUFFIX,minimaxi.com
 DOMAIN-SUFFIX,xingyeai.com
 DOMAIN-SUFFIX,chatterfly.cn
-DOMAIN-SUFFIX,trae.guru
+DOMAIN-SUFFIX,mcprev.cn
 DOMAIN-SUFFIX,chatterflycdn.com
 DOMAIN-SUFFIX,codebuddy.cn
 DOMAIN-SUFFIX,workbuddy.cn
 DOMAIN-SUFFIX,workbuddy.host
-DOMAIN-SUFFIX,trae.cn
-DOMAIN-SUFFIX,tcwqqdy.guru
-DOMAIN-SUFFIX,mcprev.cn
+DOMAIN-SUFFIX,mchost.guru
+DOMAIN-SUFFIX,mcdemo.show
+DOMAIN-SUFFIX,mcbaas.work
 DOMAIN-SUFFIX,baichuan-ai.com
 DOMAIN-SUFFIX,nia-teams.com
 DOMAIN-SUFFIX,cueme.cn
@@ -87,6 +87,9 @@ DOMAIN-SUFFIX,favonis.cloud
 DOMAIN-SUFFIX,favonis.com
 DOMAIN-SUFFIX,favonis.space
 DOMAIN-SUFFIX,ai-indeed.com
+DOMAIN-SUFFIX,miaibox.com
+DOMAIN-SUFFIX,xiaoaiassist.com
+DOMAIN-SUFFIX,xiaomimimo.com
 DOMAIN-SUFFIX,askdiandian.com
 DOMAIN-SUFFIX,diandianlife.top
 DOMAIN-SUFFIX,deepseek.com
@@ -126,16 +129,13 @@ DOMAIN-SUFFIX,pixeldance.com
 DOMAIN-SUFFIX,api-building.fun
 DOMAIN-SUFFIX,doudou.com
 DOMAIN-SUFFIX,marscode.cn
-DOMAIN-SUFFIX,mcbaas.work
-DOMAIN-SUFFIX,mcdemo.show
-DOMAIN-SUFFIX,mchost.guru
 DOMAIN-SUFFIX,yuanqi.tencent.com
 DOMAIN-SUFFIX,yuanbao.tencent.com
 DOMAIN-SUFFIX,hunyuan.tencent.com
 DOMAIN-SUFFIX,chatterfly.tencent.com
 DOMAIN-SUFFIX,xinghuo.xfyun.cn
-DOMAIN-SUFFIX,marscode.com.cn
-DOMAIN-SUFFIX,trae.com.cn
 DOMAIN-SUFFIX,yiyan.baidu.com
 DOMAIN-SUFFIX,tongyi.aliyun.com
 DOMAIN-SUFFIX,qianwen.aliyun.com
+DOMAIN-SUFFIX,marscode.com.cn
+DOMAIN-SUFFIX,trae.com.cn
