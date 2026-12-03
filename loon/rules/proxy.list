@@ -3,8 +3,8 @@
 # REPO: https://github.com/seeson/Custom_Loon_Rules
 # UPDATED: 2025-09-16 04:24:33 CST
 # DOMAIN: 89
-# DOMAIN-SUFFIX: 25785
-# TOTAL: 25874
+# DOMAIN-SUFFIX: 25786
+# TOTAL: 25875
 
 DOMAIN,1password.drift.click
 DOMAIN,adobeereg.com
@@ -17662,6 +17662,7 @@ DOMAIN-SUFFIX,paysitesreviews.net
 DOMAIN-SUFFIX,paywb.com
 DOMAIN-SUFFIX,paywb.ru
 DOMAIN-SUFFIX,payypal.com
+DOMAIN-SUFFIX,payzonaecom.com
 DOMAIN-SUFFIX,pbabes.com
 DOMAIN-SUFFIX,pbjar1205.pro
 DOMAIN-SUFFIX,pbs.org

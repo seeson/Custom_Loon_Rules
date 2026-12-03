@@ -3,8 +3,8 @@
 # REPO: https://github.com/seeson/Custom_Loon_Rules
 # UPDATED: 2025-09-16 04:24:23 CST
 # DOMAIN: 539
-# DOMAIN-SUFFIX: 4436
-# TOTAL: 4975
+# DOMAIN-SUFFIX: 4448
+# TOTAL: 4987
 
 DOMAIN,2mdn-cn.net
 DOMAIN,2mdn.net
@@ -872,6 +872,7 @@ DOMAIN-SUFFIX,9553.com
 DOMAIN-SUFFIX,95598pay.com
 DOMAIN-SUFFIX,95ykf.com
 DOMAIN-SUFFIX,962.net
+DOMAIN-SUFFIX,96225.com
 DOMAIN-SUFFIX,9718.com
 DOMAIN-SUFFIX,97ting.com
 DOMAIN-SUFFIX,99166.com
@@ -1609,6 +1610,7 @@ DOMAIN-SUFFIX,cxmt.com
 DOMAIN-SUFFIX,cy.com
 DOMAIN-SUFFIX,cyagen.com
 DOMAIN-SUFFIX,cybtc.com
+DOMAIN-SUFFIX,cyctapp.com
 DOMAIN-SUFFIX,cydiabc.top
 DOMAIN-SUFFIX,cyol.com
 DOMAIN-SUFFIX,cyol.net
@@ -1997,6 +1999,7 @@ DOMAIN-SUFFIX,flycua.com
 DOMAIN-SUFFIX,flyme.com
 DOMAIN-SUFFIX,flymeauto.com
 DOMAIN-SUFFIX,fm365.com
+DOMAIN-SUFFIX,fmetro.net
 DOMAIN-SUFFIX,fn-mart.com
 DOMAIN-SUFFIX,fnjiasu.com
 DOMAIN-SUFFIX,fnnas.com
@@ -2101,6 +2104,7 @@ DOMAIN-SUFFIX,fxt365.com
 DOMAIN-SUFFIX,fxxz.com
 DOMAIN-SUFFIX,fzaqjy.com
 DOMAIN-SUFFIX,fzfinancing.com
+DOMAIN-SUFFIX,fzmtr.com
 DOMAIN-SUFFIX,fzwqq.com
 DOMAIN-SUFFIX,gaishitongshu.com
 DOMAIN-SUFFIX,galaxyasset.com
@@ -2252,6 +2256,7 @@ DOMAIN-SUFFIX,gzmtr.com
 DOMAIN-SUFFIX,gzmtrticket.com
 DOMAIN-SUFFIX,gztv.com
 DOMAIN-SUFFIX,gzwanju.com
+DOMAIN-SUFFIX,gzyct.com
 DOMAIN-SUFFIX,gzyowin.com
 DOMAIN-SUFFIX,h3c.com
 DOMAIN-SUFFIX,h5uc.com
@@ -2360,6 +2365,7 @@ DOMAIN-SUFFIX,hkmanga.com
 DOMAIN-SUFFIX,hktheone.com
 DOMAIN-SUFFIX,hlgdata.com
 DOMAIN-SUFFIX,hlzqgs.com
+DOMAIN-SUFFIX,hmhpay.com
 DOMAIN-SUFFIX,hn-cbec.com
 DOMAIN-SUFFIX,hnacargo.com
 DOMAIN-SUFFIX,hnair.com
@@ -2468,6 +2474,9 @@ DOMAIN-SUFFIX,hydun.com
 DOMAIN-SUFFIX,hypercachenode.com
 DOMAIN-SUFFIX,hzdtv.tv
 DOMAIN-SUFFIX,hzman.net
+DOMAIN-SUFFIX,hzmetro.com
+DOMAIN-SUFFIX,hzmetro.net
+DOMAIN-SUFFIX,i-amtr.com
 DOMAIN-SUFFIX,i360mall.com
 DOMAIN-SUFFIX,i3839.com
 DOMAIN-SUFFIX,i8tq.com
@@ -3980,6 +3989,7 @@ DOMAIN-SUFFIX,szfw.org
 DOMAIN-SUFFIX,szhdy.com
 DOMAIN-SUFFIX,szhk.com
 DOMAIN-SUFFIX,szlcsc.com
+DOMAIN-SUFFIX,szlhtram.com
 DOMAIN-SUFFIX,szmc.net
 DOMAIN-SUFFIX,sznews.com
 DOMAIN-SUFFIX,szpgm.com
@@ -4513,7 +4523,6 @@ DOMAIN-SUFFIX,xiayx.com
 DOMAIN-SUFFIX,xiazaiba.com
 DOMAIN-SUFFIX,xiberia.net
 DOMAIN-SUFFIX,xiezuocat.com
-DOMAIN-SUFFIX,xihuan
 DOMAIN-SUFFIX,xilu.com
 DOMAIN-SUFFIX,ximalaya.com
 DOMAIN-SUFFIX,xinchacha.com
@@ -4548,6 +4557,8 @@ DOMAIN-SUFFIX,xjietiao.com
 DOMAIN-SUFFIX,xkw.com
 DOMAIN-SUFFIX,xmcdn.com
 DOMAIN-SUFFIX,xmcimg.com
+DOMAIN-SUFFIX,xmecard.com
+DOMAIN-SUFFIX,xmgdjt.net
 DOMAIN-SUFFIX,xmhouse.com
 DOMAIN-SUFFIX,xmoj.tech
 DOMAIN-SUFFIX,xn--1qqw23a
@@ -4561,6 +4572,7 @@ DOMAIN-SUFFIX,xn--6qq986b3xl
 DOMAIN-SUFFIX,xn--8y0a063a
 DOMAIN-SUFFIX,xn--9et52u
 DOMAIN-SUFFIX,xn--9krt00a
+DOMAIN-SUFFIX,xn--ces58mzziik1c.com
 DOMAIN-SUFFIX,xn--czr694b
 DOMAIN-SUFFIX,xn--czrs0t
 DOMAIN-SUFFIX,xn--czru2d
