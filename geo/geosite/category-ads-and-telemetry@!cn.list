@@ -1,0 +1,11 @@
+# NAME: category-ads-and-telemetry@!cn
+# AUTHOR: SeesoN
+# REPO: https://github.com/seeson/Custom_Loon_Rules
+# UPDATED: 2026-12-05 11:59:32
+# TOTAL: 4
+# DOMAIN-SUFFIX: 4
+
+DOMAIN-SUFFIX,dt.dbankcloud.ru
+DOMAIN-SUFFIX,htrace.wetvinfo.com
+DOMAIN-SUFFIX,analytics.tiktok.com
+DOMAIN-SUFFIX,htrace.wetvinfo.com

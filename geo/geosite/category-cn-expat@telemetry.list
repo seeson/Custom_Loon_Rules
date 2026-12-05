@@ -1,0 +1,8 @@
+# NAME: category-cn-expat@telemetry
+# AUTHOR: SeesoN
+# REPO: https://github.com/seeson/Custom_Loon_Rules
+# UPDATED: 2026-12-05 11:59:38
+# TOTAL: 1
+# DOMAIN-SUFFIX: 1
+
+DOMAIN-SUFFIX,htrace.wetvinfo.com

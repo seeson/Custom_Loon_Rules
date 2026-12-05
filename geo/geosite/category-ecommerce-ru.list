@@ -1,24 +1,13 @@
 # NAME: category-ecommerce-ru
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-04 19:22:43
+# UPDATED: 2026-12-05 11:59:41
 # TOTAL: 201
 # DOMAIN: 34
 # DOMAIN-SUFFIX: 167
 
-DOMAIN-SUFFIX,wb.ru
-DOMAIN-SUFFIX,ozonru.eu
-DOMAIN-SUFFIX,avito.com
-DOMAIN-SUFFIX,avito.ru
-DOMAIN-SUFFIX,avito.st
-DOMAIN-SUFFIX,avito.tech
-DOMAIN-SUFFIX,cian.ru
-DOMAIN-SUFFIX,cian.site
-DOMAIN-SUFFIX,ciangroup.ru
-DOMAIN-SUFFIX,dmir.ru
-DOMAIN-SUFFIX,poudobnee.com
-DOMAIN-SUFFIX,xn--80aaafbpzn5blfby1p.xn--p1ai
-DOMAIN-SUFFIX,xn--80aaeib8abrryx4k.xn--p1ai
+DOMAIN-SUFFIX,wbrep.ru
+DOMAIN-SUFFIX,paywb.com
 DOMAIN-SUFFIX,flowwow-images.com
 DOMAIN-SUFFIX,flowwow.com
 DOMAIN-SUFFIX,funpay.com
@@ -46,7 +35,7 @@ DOMAIN-SUFFIX,ozon.li
 DOMAIN-SUFFIX,ozon.market
 DOMAIN-SUFFIX,rocketozon.by
 DOMAIN-SUFFIX,o3.ru
-DOMAIN-SUFFIX,drom.ru
+DOMAIN-SUFFIX,ozon.ru
 DOMAIN-SUFFIX,ozon.express
 DOMAIN-SUFFIX,xn--80aafgovrgbc7am.xn--p1ai
 DOMAIN-SUFFIX,ozoncard.ru
@@ -57,10 +46,10 @@ DOMAIN-SUFFIX,ozonglobalevents.com
 DOMAIN-SUFFIX,ozonpartners.by
 DOMAIN-SUFFIX,ozonpartners.ru
 DOMAIN-SUFFIX,ozonrocet.by
-DOMAIN-SUFFIX,ozonroket.by
+DOMAIN-SUFFIX,drom.ru
 DOMAIN-SUFFIX,xn----8sbahiqzthbd0bn.xn--p1ai
 DOMAIN-SUFFIX,ozonru.com
-DOMAIN-SUFFIX,wbautomation.ru
+DOMAIN-SUFFIX,ozonru.eu
 DOMAIN-SUFFIX,ozonru.me
 DOMAIN-SUFFIX,ozonsport.ru
 DOMAIN-SUFFIX,ozonstatus.ru
@@ -71,7 +60,7 @@ DOMAIN-SUFFIX,etradebook.ru
 DOMAIN-SUFFIX,geobasket.ru
 DOMAIN-SUFFIX,mp.world
 DOMAIN-SUFFIX,onlyjobs.ru
-DOMAIN-SUFFIX,paywb.com
+DOMAIN-SUFFIX,wbstatic.net
 DOMAIN-SUFFIX,paywb.ru
 DOMAIN-SUFFIX,russoutdoor.ru
 DOMAIN-SUFFIX,rwb.ru
@@ -88,9 +77,9 @@ DOMAIN-SUFFIX,wb-sale.ru
 DOMAIN-SUFFIX,wb.am
 DOMAIN-SUFFIX,wb.kg
 DOMAIN-SUFFIX,wb.kz
-DOMAIN-SUFFIX,ozon.ru
-DOMAIN-SUFFIX,rdrom.ru
-DOMAIN-SUFFIX,cm.expert
+DOMAIN-SUFFIX,wb.ru
+DOMAIN-SUFFIX,wbautomation.ru
+DOMAIN-SUFFIX,wbautomation.tech
 DOMAIN-SUFFIX,wbbasket.ru
 DOMAIN-SUFFIX,wbcontent.net
 DOMAIN-SUFFIX,wbdubna.ru
@@ -99,9 +88,9 @@ DOMAIN-SUFFIX,wbmail.ru
 DOMAIN-SUFFIX,wbmotivator.ru
 DOMAIN-SUFFIX,wbpay.ru
 DOMAIN-SUFFIX,wbr.by
-DOMAIN-SUFFIX,wbrep.ru
-DOMAIN-SUFFIX,wbstatic.net
-DOMAIN-SUFFIX,wbstatic.ru
+DOMAIN-SUFFIX,ozonroket.by
+DOMAIN-SUFFIX,rdrom.ru
+DOMAIN-SUFFIX,cian.site
 DOMAIN-SUFFIX,wbtek.ru
 DOMAIN-SUFFIX,wbwh.ru
 DOMAIN-SUFFIX,wbwh.tech
@@ -164,16 +153,26 @@ DOMAIN-SUFFIX,wolfberries.ru
 DOMAIN-SUFFIX,xn--80acbjgmges7ca.xn--p1ai
 DOMAIN-SUFFIX,xn--80acbjgsdq2cl.xn--p1ai
 DOMAIN-SUFFIX,apiauto.ru
-DOMAIN-SUFFIX,avto.ru
-DOMAIN-SUFFIX,autoru.me
-DOMAIN-SUFFIX,wbautomation.tech
+DOMAIN-SUFFIX,xn--80aaeib8abrryx4k.xn--p1ai
+DOMAIN-SUFFIX,xn--80aaafbpzn5blfby1p.xn--p1ai
+DOMAIN-SUFFIX,poudobnee.com
+DOMAIN-SUFFIX,dmir.ru
 DOMAIN-SUFFIX,auto.ru
+DOMAIN-SUFFIX,autoru.me
+DOMAIN-SUFFIX,avto.ru
+DOMAIN-SUFFIX,cm.expert
+DOMAIN-SUFFIX,avito.com
+DOMAIN-SUFFIX,avito.ru
+DOMAIN-SUFFIX,avito.st
+DOMAIN-SUFFIX,avito.tech
+DOMAIN-SUFFIX,cian.ru
+DOMAIN-SUFFIX,wbstatic.ru
+DOMAIN-SUFFIX,ciangroup.ru
 DOMAIN-SUFFIX,ewisdom.us.kg
+DOMAIN-SUFFIX,ozon.com.kz
 DOMAIN-SUFFIX,ozonru.co.il
 DOMAIN-SUFFIX,ozon.com.by
-DOMAIN-SUFFIX,ozon.com.kz
 DOMAIN-SUFFIX,wildberries.co.il
-DOMAIN,stats.avito.ru
 DOMAIN,ad.ozone.ru
 DOMAIN,adv.ozon.ru
 DOMAIN,agency-adv.ozon.ru
@@ -207,3 +206,4 @@ DOMAIN,marketing-info.wildberries.ru
 DOMAIN,marketplace-sentry.wb.ru
 DOMAIN,sentry.wb.ru
 DOMAIN,web-analytics.wildberries.ru
+DOMAIN,stats.avito.ru

@@ -1,0 +1,9 @@
+# NAME: bybit@telemetry
+# AUTHOR: SeesoN
+# REPO: https://github.com/seeson/Custom_Loon_Rules
+# UPDATED: 2026-12-05 11:59:28
+# TOTAL: 2
+# DOMAIN-SUFFIX: 2
+
+DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
+DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de
