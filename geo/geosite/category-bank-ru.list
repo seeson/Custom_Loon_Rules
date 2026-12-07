@@ -1,7 +1,7 @@
 # NAME: category-bank-ru
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-06 11:38:10
+# UPDATED: 2026-12-07 11:54:34
 # TOTAL: 359
 # DOMAIN: 3
 # DOMAIN-SUFFIX: 356
@@ -9,7 +9,7 @@
 DOMAIN,edu.tinkoff.ru
 DOMAIN,education.tbank.ru
 DOMAIN-SUFFIX,norvikbank.ru
-DOMAIN-SUFFIX,rbcredit.ru
+DOMAIN-SUFFIX,jfn.su
 DOMAIN-SUFFIX,alfabank.st
 DOMAIN-SUFFIX,alfadirect.ru
 DOMAIN-SUFFIX,myapelsin.ru
@@ -159,7 +159,7 @@ DOMAIN-SUFFIX,expobank.ru
 DOMAIN-SUFFIX,finambank.ru
 DOMAIN-SUFFIX,finstarbank.ru
 DOMAIN-SUFFIX,forabank.ru
-DOMAIN-SUFFIX,spasibosberbank.ru
+DOMAIN-SUFFIX,tinkoff-edu.ru
 DOMAIN-SUFFIX,forshtadt.ru
 DOMAIN-SUFFIX,gaztransbank.ru
 DOMAIN-SUFFIX,gebank.ru
@@ -184,7 +184,7 @@ DOMAIN-SUFFIX,mvs-bank.ru
 DOMAIN-SUFFIX,nico-bank.ru
 DOMAIN-SUFFIX,nipbank.ru
 DOMAIN-SUFFIX,noosferabank.ru
-DOMAIN-SUFFIX,t-capital-funds.ru
+DOMAIN-SUFFIX,rosbank-capital.ru
 DOMAIN-SUFFIX,alfabank.ru
 DOMAIN-SUFFIX,nspk.ru
 DOMAIN-SUFFIX,ns-bank.ru
@@ -203,9 +203,9 @@ DOMAIN-SUFFIX,rencredit.ru
 DOMAIN-SUFFIX,resocreditbank.ru
 DOMAIN-SUFFIX,rsb.ru
 DOMAIN-SUFFIX,rshb.ru
-DOMAIN-SUFFIX,spasibosb.ru
-DOMAIN-SUFFIX,spasibobonus.ru
-DOMAIN-SUFFIX,spasibo.market
+DOMAIN-SUFFIX,prodcontest.com
+DOMAIN-SUFFIX,cu.ru
+DOMAIN-SUFFIX,centraluniversity.ru
 DOMAIN-SUFFIX,sbibankllc.ru
 DOMAIN-SUFFIX,sdm.ru
 DOMAIN-SUFFIX,seb.ru
@@ -218,7 +218,7 @@ DOMAIN-SUFFIX,slbank.ru
 DOMAIN-SUFFIX,smbcr-bank.ru
 DOMAIN-SUFFIX,sngb.ru
 DOMAIN-SUFFIX,socium-bank.ru
-DOMAIN-SUFFIX,spasibo.digital
+DOMAIN-SUFFIX,xn--h1ao.site
 DOMAIN-SUFFIX,svoi.ru
 DOMAIN-SUFFIX,tagbank.ru
 DOMAIN-SUFFIX,tatsotsbank.ru
@@ -237,6 +237,21 @@ DOMAIN-SUFFIX,vlb100.ru
 DOMAIN-SUFFIX,vlbb.ru
 DOMAIN-SUFFIX,wb-bank.ru
 DOMAIN-SUFFIX,ziraatbank.ru
+DOMAIN-SUFFIX,bps-sberbank.by
+DOMAIN-SUFFIX,sber-bank.by
+DOMAIN-SUFFIX,sber.ru
+DOMAIN-SUFFIX,sberbank.com
+DOMAIN-SUFFIX,sberbank.ru
+DOMAIN-SUFFIX,sbrf.ru
+DOMAIN-SUFFIX,yookassa.ru
+DOMAIN-SUFFIX,yoomoney.ru
+DOMAIN-SUFFIX,cplsb.ru
+DOMAIN-SUFFIX,sberspasibo.ru
+DOMAIN-SUFFIX,spasibo.digital
+DOMAIN-SUFFIX,spasibo.market
+DOMAIN-SUFFIX,spasibobonus.ru
+DOMAIN-SUFFIX,spasibosb.ru
+DOMAIN-SUFFIX,spasibosberbank.ru
 DOMAIN-SUFFIX,xn----7sbhmncai5a0arm7c1e.xn--p1ai
 DOMAIN-SUFFIX,xn----8sbkfzespdwig.xn--p1ai
 DOMAIN-SUFFIX,xn----8sbwjbxyd.xn--p1ai
@@ -267,7 +282,7 @@ DOMAIN-SUFFIX,gosdolgi.ru
 DOMAIN-SUFFIX,it-katok.ru
 DOMAIN-SUFFIX,it-picnic.ru
 DOMAIN-SUFFIX,it-piknik.ru
-DOMAIN-SUFFIX,jfn.su
+DOMAIN-SUFFIX,novikom.ru
 DOMAIN-SUFFIX,jira-tcsbank.ru
 DOMAIN-SUFFIX,jump.taxi
 DOMAIN-SUFFIX,jumpwork.ru
@@ -282,10 +297,10 @@ DOMAIN-SUFFIX,my-tbank.ru
 DOMAIN-SUFFIX,phoenix-ca.ru
 DOMAIN-SUFFIX,private-banking.ru
 DOMAIN-SUFFIX,rbcollect.ru
-DOMAIN-SUFFIX,novikom.ru
+DOMAIN-SUFFIX,rbcredit.ru
 DOMAIN-SUFFIX,rf-sim-mobile.ru
 DOMAIN-SUFFIX,rosbank-auto.ru
-DOMAIN-SUFFIX,rosbank-capital.ru
+DOMAIN-SUFFIX,alfa.me
 DOMAIN-SUFFIX,rosbank-credit.com
 DOMAIN-SUFFIX,rosbank-dom.ru
 DOMAIN-SUFFIX,rosbank-leasing.ru
@@ -300,7 +315,7 @@ DOMAIN-SUFFIX,t-bank-app.ru
 DOMAIN-SUFFIX,t-bank-app.su
 DOMAIN-SUFFIX,t-bank.by
 DOMAIN-SUFFIX,t-calls.ru
-DOMAIN-SUFFIX,alfa.me
+DOMAIN-SUFFIX,t-capital-funds.ru
 DOMAIN-SUFFIX,t-cpa.ru
 DOMAIN-SUFFIX,t-dengi.ru
 DOMAIN-SUFFIX,t-finance.group
@@ -342,21 +357,6 @@ DOMAIN-SUFFIX,unidraw.io
 DOMAIN-SUFFIX,xn--90aifd0az.shop
 DOMAIN-SUFFIX,xn--b1aechhj6bof8g5a.site
 DOMAIN-SUFFIX,xn--d1abkf4ap.fun
-DOMAIN-SUFFIX,xn--h1ao.site
-DOMAIN-SUFFIX,centraluniversity.ru
-DOMAIN-SUFFIX,cu.ru
-DOMAIN-SUFFIX,prodcontest.com
-DOMAIN-SUFFIX,tinkoff-edu.ru
-DOMAIN-SUFFIX,bps-sberbank.by
-DOMAIN-SUFFIX,sber-bank.by
-DOMAIN-SUFFIX,sber.ru
-DOMAIN-SUFFIX,sberbank.com
-DOMAIN-SUFFIX,sberbank.ru
-DOMAIN-SUFFIX,sbrf.ru
-DOMAIN-SUFFIX,yookassa.ru
-DOMAIN-SUFFIX,yoomoney.ru
-DOMAIN-SUFFIX,cplsb.ru
-DOMAIN-SUFFIX,sberspasibo.ru
 DOMAIN-SUFFIX,ssb.msk.ru
 DOMAIN-SUFFIX,ru.ccb.com
 DOMAIN-SUFFIX,finance.ozon.ru
