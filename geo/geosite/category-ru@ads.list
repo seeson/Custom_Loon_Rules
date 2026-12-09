@@ -1,7 +1,7 @@
 # NAME: category-ru@ads
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-08 15:58:58
+# UPDATED: 2026-12-09 15:22:43
 # TOTAL: 192
 # DOMAIN: 126
 # DOMAIN-SUFFIX: 66
@@ -12,6 +12,20 @@ DOMAIN-SUFFIX,roistat.com
 DOMAIN-SUFFIX,targetads.io
 DOMAIN-SUFFIX,terratraf.com
 DOMAIN-SUFFIX,terratraf.io
+DOMAIN-SUFFIX,neon.click
+DOMAIN-SUFFIX,sbermarketing.ru
+DOMAIN,error-tracking.megamarket.tech
+DOMAIN,metrics.21-school.ru
+DOMAIN,sentry.sberauto.com
+DOMAIN,tracing-http.megamarket.tech
+DOMAIN-SUFFIX,ads.sber.ru
+DOMAIN-SUFFIX,clickstream.sberbank.ru
+DOMAIN,visor.sberbank.ru
+DOMAIN,sentry.iptv.rt.ru
+DOMAIN,ads.x5.ru
+DOMAIN,ads.x5media.ru
+DOMAIN,sentry.x5.ru
+DOMAIN,stats.avito.ru
 DOMAIN,ad.ozone.ru
 DOMAIN,adv.ozon.ru
 DOMAIN,agency-adv.ozon.ru
@@ -45,13 +59,32 @@ DOMAIN,marketing-info.wildberries.ru
 DOMAIN,marketplace-sentry.wb.ru
 DOMAIN,sentry.wb.ru
 DOMAIN,web-analytics.wildberries.ru
-DOMAIN,stats.avito.ru
-DOMAIN,ads.x5.ru
-DOMAIN,ads.x5media.ru
-DOMAIN,sentry.x5.ru
+DOMAIN,api-eu.carrotquest.app
+DOMAIN,api-eu.carrotquest.io
+DOMAIN,api-ru.carrotquest.app
+DOMAIN,api-ru.carrotquest.io
+DOMAIN,api-secure.carrotquest.app
+DOMAIN,api-secure.carrottrack.app
+DOMAIN,api.carrotquest.app
+DOMAIN,api.carrotquest.io
+DOMAIN,api.carrottrack.app
+DOMAIN,api.dashly.app
+DOMAIN,api.dashlytrack.app
+DOMAIN-SUFFIX,e.mindbox.ru
+DOMAIN-SUFFIX,g.mindbox.ru
+DOMAIN-SUFFIX,s.mindbox.ru
+DOMAIN,api-js.mindbox.ru
+DOMAIN,api-ru.mindbox.cloud
+DOMAIN,api-staging.mindbox.ru
+DOMAIN,api.mindbox.cloud
+DOMAIN,api.mindbox.ru
+DOMAIN,sentry.mindbox.ru
+DOMAIN,sentry.popmechanic.ru
 DOMAIN-SUFFIX,ads.sber.ru
 DOMAIN-SUFFIX,clickstream.sberbank.ru
 DOMAIN,visor.sberbank.ru
+DOMAIN-SUFFIX,a.mts.ru
+DOMAIN-SUFFIX,obs.mts.ru
 DOMAIN,metrika.kontur.ru
 DOMAIN,sentry.kontur.host
 DOMAIN-SUFFIX,ad.mail.ru
@@ -124,39 +157,6 @@ DOMAIN,advk.vk.ru
 DOMAIN,analytics.vk.ru
 DOMAIN,stats.vk-portal.net
 DOMAIN,target.vk.com
-DOMAIN-SUFFIX,a.mts.ru
-DOMAIN-SUFFIX,obs.mts.ru
-DOMAIN,sentry.iptv.rt.ru
-DOMAIN-SUFFIX,e.mindbox.ru
-DOMAIN-SUFFIX,g.mindbox.ru
-DOMAIN-SUFFIX,s.mindbox.ru
-DOMAIN,api-js.mindbox.ru
-DOMAIN,api-ru.mindbox.cloud
-DOMAIN,api-staging.mindbox.ru
-DOMAIN,api.mindbox.cloud
-DOMAIN,api.mindbox.ru
-DOMAIN,sentry.mindbox.ru
-DOMAIN,sentry.popmechanic.ru
-DOMAIN-SUFFIX,neon.click
-DOMAIN-SUFFIX,sbermarketing.ru
-DOMAIN,error-tracking.megamarket.tech
-DOMAIN,metrics.21-school.ru
-DOMAIN,sentry.sberauto.com
-DOMAIN,tracing-http.megamarket.tech
-DOMAIN-SUFFIX,ads.sber.ru
-DOMAIN-SUFFIX,clickstream.sberbank.ru
-DOMAIN,visor.sberbank.ru
-DOMAIN,api-eu.carrotquest.app
-DOMAIN,api-eu.carrotquest.io
-DOMAIN,api-ru.carrotquest.app
-DOMAIN,api-ru.carrotquest.io
-DOMAIN,api-secure.carrotquest.app
-DOMAIN,api-secure.carrottrack.app
-DOMAIN,api.carrotquest.app
-DOMAIN,api.carrotquest.io
-DOMAIN,api.carrottrack.app
-DOMAIN,api.dashly.app
-DOMAIN,api.dashlytrack.app
 DOMAIN-SUFFIX,adfox.ru
 DOMAIN-SUFFIX,adfox.yandex.ru
 DOMAIN-SUFFIX,admetrica.ru
