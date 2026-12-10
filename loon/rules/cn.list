@@ -3,8 +3,8 @@
 # REPO: https://github.com/seeson/Custom_Loon_Rules
 # UPDATED: 2025-09-16 04:24:23 CST
 # DOMAIN: 396
-# DOMAIN-SUFFIX: 108431
-# TOTAL: 108827
+# DOMAIN-SUFFIX: 108429
+# TOTAL: 108825
 
 DOMAIN,2mdn-cn.net
 DOMAIN,2mdn.net
@@ -73870,8 +73870,6 @@ DOMAIN-SUFFIX,qweather.com
 DOMAIN-SUFFIX,qweather.net
 DOMAIN-SUFFIX,qweatherapi.com
 DOMAIN-SUFFIX,qwebapp.com
-DOMAIN-SUFFIX,qwen.ai
-DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,qwerdns.com
 DOMAIN-SUFFIX,qwerhost.com
 DOMAIN-SUFFIX,qwfync.com

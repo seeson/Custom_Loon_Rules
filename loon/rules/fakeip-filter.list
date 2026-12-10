@@ -2,9 +2,9 @@
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
 # UPDATED: 2025-09-16 04:24:27 CST
-# DOMAIN: 467
-# DOMAIN-SUFFIX: 90
-# TOTAL: 557
+# DOMAIN: 466
+# DOMAIN-SUFFIX: 88
+# TOTAL: 554
 
 DOMAIN,adguardteam.github.io
 DOMAIN,adrules.top
@@ -29,14 +29,11 @@ DOMAIN,mobileoc.music.tc.qq.com
 DOMAIN,music.taihe.com
 DOMAIN,musicapi.taihe.com
 DOMAIN,na.b.g-tun.com
-DOMAIN,ntp-b.nist.gov
-DOMAIN,ntp-c.colorado.edu
-DOMAIN,ntp-d.nist.gov
-DOMAIN,ntp-wwv.nist.gov
 DOMAIN,ntp.aliyun.com
 DOMAIN,ntp.tencent.com
 DOMAIN,ntp.time.nl
 DOMAIN,ntp.ubuntu.com
+DOMAIN,ntp.ufe.cz
 DOMAIN,ntp0.ntp-servers.net
 DOMAIN,ntp1.aliyun.com
 DOMAIN,ntp1.ntp-servers.net
@@ -73,6 +70,7 @@ DOMAIN,shark007.net
 DOMAIN,songsearch.kugou.com
 DOMAIN,static.adtidy.org
 DOMAIN,staticauth.openrelay.metered.ca
+DOMAIN,stdtime.gov.hk
 DOMAIN,streamoc.music.tc.qq.com
 DOMAIN,stun.12connect.com
 DOMAIN,stun.12voip.com
@@ -448,12 +446,17 @@ DOMAIN,time.amazonaws.cn
 DOMAIN,time.apple.com
 DOMAIN,time.asia.apple.com
 DOMAIN,time.aws.com
+DOMAIN,time.chu.nrc.ca
 DOMAIN,time.cloudflare.com
 DOMAIN,time.euro.apple.com
 DOMAIN,time.facebook.com
 DOMAIN,time.google.com
+DOMAIN,time.hko.hk
 DOMAIN,time.izatcloud.net
 DOMAIN,time.nist.gov
+DOMAIN,time.nrc.ca
+DOMAIN,time.smg.gov.mo
+DOMAIN,time.ufe.cz
 DOMAIN,time.windows.com
 DOMAIN,time.xtracloud.net
 DOMAIN,time1.facebook.com
@@ -466,11 +469,7 @@ DOMAIN,time4.facebook.com
 DOMAIN,time4.google.com
 DOMAIN,time5.facebook.com
 DOMAIN,trackercdn.kugou.com
-DOMAIN,ut1-time.colorado.edu
 DOMAIN,ut1-wwv.nist.gov
-DOMAIN,utcnist.colorado.edu
-DOMAIN,utcnist2.colorado.edu
-DOMAIN,utcnist3.colorado.edu
 DOMAIN,xnotify.xboxlive.com
 DOMAIN,xtratime.qcomgeo2.com
 DOMAIN-SUFFIX,126.net
@@ -528,7 +527,6 @@ DOMAIN-SUFFIX,ntp.se
 DOMAIN-SUFFIX,ntp.t.ring.gr.jp
 DOMAIN-SUFFIX,ntp.tohoku.ac.jp
 DOMAIN-SUFFIX,ntp.tut.ac.jp
-DOMAIN-SUFFIX,ntp.ufe.cz
 DOMAIN-SUFFIX,ntp0.ring.gr.jp
 DOMAIN-SUFFIX,ntp1.jst.mfeed.ad.jp
 DOMAIN-SUFFIX,ntp1.plala.or.jp
@@ -555,7 +553,6 @@ DOMAIN-SUFFIX,srv.nintendo.net
 DOMAIN-SUFFIX,steamcontent.com
 DOMAIN-SUFFIX,test
 DOMAIN-SUFFIX,time.edu.cn
-DOMAIN-SUFFIX,time.nrc.ca
 DOMAIN-SUFFIX,uu.163.com
 DOMAIN-SUFFIX,wargaming.net
 DOMAIN-SUFFIX,wggames.cn
