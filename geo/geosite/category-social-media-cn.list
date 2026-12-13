@@ -1,7 +1,7 @@
 # NAME: category-social-media-cn
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-12 20:02:55
+# UPDATED: 2026-12-13 17:52:16
 # TOTAL: 57
 # DOMAIN-SUFFIX: 57
 
@@ -34,6 +34,12 @@ DOMAIN-SUFFIX,uneedx.com
 DOMAIN-SUFFIX,zastatic.com
 DOMAIN-SUFFIX,zhenai.com
 DOMAIN-SUFFIX,zsxq.com
+DOMAIN-SUFFIX,coolapk.com
+DOMAIN-SUFFIX,coolapkmarket.com
+DOMAIN-SUFFIX,coolapkmarket.net
+DOMAIN-SUFFIX,douban.com
+DOMAIN-SUFFIX,douban.fm
+DOMAIN-SUFFIX,doubanio.com
 DOMAIN-SUFFIX,gracg.com
 DOMAIN-SUFFIX,procg.cn
 DOMAIN-SUFFIX,hupu.com
@@ -49,12 +55,6 @@ DOMAIN-SUFFIX,zhihu.com
 DOMAIN-SUFFIX,zhimg.com
 DOMAIN-SUFFIX,laiyagushi.com
 DOMAIN-SUFFIX,vzuu.com
-DOMAIN-SUFFIX,coolapk.com
-DOMAIN-SUFFIX,coolapkmarket.com
-DOMAIN-SUFFIX,coolapkmarket.net
-DOMAIN-SUFFIX,douban.com
-DOMAIN-SUFFIX,douban.fm
-DOMAIN-SUFFIX,doubanio.com
 DOMAIN-SUFFIX,ivwen.com
 DOMAIN-SUFFIX,meipian.cn
 DOMAIN-SUFFIX,meipian.me
