@@ -1,20 +1,21 @@
 # NAME: category-ai-ru
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-14 18:21:36
-# TOTAL: 13
-# DOMAIN-SUFFIX: 13
+# UPDATED: 2026-12-16 00:19:56
+# TOTAL: 14
+# DOMAIN-SUFFIX: 14
 
-DOMAIN-SUFFIX,polza.ai
-DOMAIN-SUFFIX,copymonkey.app
-DOMAIN-SUFFIX,devmachine.ai
-DOMAIN-SUFFIX,gerwin.io
-DOMAIN-SUFFIX,giga.chat
-DOMAIN-SUFFIX,gptunnel.ru
-DOMAIN-SUFFIX,aiesa.ru
-DOMAIN-SUFFIX,robotext.io
+DOMAIN-SUFFIX,kvantora.ai
 DOMAIN-SUFFIX,rugpt.io
 DOMAIN-SUFFIX,tokenator.top
+DOMAIN-SUFFIX,giga.chat
+DOMAIN-SUFFIX,copymonkey.app
+DOMAIN-SUFFIX,devmachine.ai
+DOMAIN-SUFFIX,gptunnel.ru
+DOMAIN-SUFFIX,gerwin.io
+DOMAIN-SUFFIX,robotext.io
+DOMAIN-SUFFIX,aiesa.ru
+DOMAIN-SUFFIX,polza.ai
 DOMAIN-SUFFIX,alice.yandex.net
-DOMAIN-SUFFIX,alice.yandex.ru
 DOMAIN-SUFFIX,alicepro.yandex.ru
+DOMAIN-SUFFIX,alice.yandex.ru

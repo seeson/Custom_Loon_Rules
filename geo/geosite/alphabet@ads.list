@@ -1,10 +1,10 @@
 # NAME: alphabet@ads
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-14 18:21:09
-# TOTAL: 54
+# UPDATED: 2026-12-16 00:19:05
+# TOTAL: 55
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 53
+# DOMAIN-SUFFIX: 54
 
 DOMAIN-SUFFIX,2mdn-cn.net
 DOMAIN-SUFFIX,2mdn.net
@@ -30,6 +30,7 @@ DOMAIN-SUFFIX,doubleclick-cn.net
 DOMAIN-SUFFIX,doubleclick.cn
 DOMAIN-SUFFIX,doubleclick.com
 DOMAIN-SUFFIX,doubleclick.net
+DOMAIN-SUFFIX,doubleclick.ne.jp
 DOMAIN-SUFFIX,fcmatch.google.com
 DOMAIN-SUFFIX,google-analytics-cn.com
 DOMAIN-SUFFIX,google-analytics.com
