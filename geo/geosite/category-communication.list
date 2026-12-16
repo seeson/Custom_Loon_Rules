@@ -1,16 +1,16 @@
 # NAME: category-communication
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-16 00:20:04
+# UPDATED: 2026-12-16 18:01:29
 # TOTAL: 160
 # DOMAIN: 2
 # DOMAIN-SUFFIX: 158
 
 DOMAIN,discord-attachments-uploads-prd.storage.googleapis.com
 DOMAIN,hammerandchisel.ssl.zendesk.com
-DOMAIN-SUFFIX,teamspeak.com
-DOMAIN-SUFFIX,whatsapp.cc
 DOMAIN-SUFFIX,botim.me
+DOMAIN-SUFFIX,dis.gd
+DOMAIN-SUFFIX,discord.co
 DOMAIN-SUFFIX,discord.com
 DOMAIN-SUFFIX,discord.design
 DOMAIN-SUFFIX,discord.dev
@@ -35,12 +35,22 @@ DOMAIN-SUFFIX,bigbeans.solutions
 DOMAIN-SUFFIX,watchanimeattheoffice.com
 DOMAIN-SUFFIX,discordapp.io
 DOMAIN-SUFFIX,discordcdn.com
-DOMAIN-SUFFIX,intercom.com
-DOMAIN-SUFFIX,intercom.io
-DOMAIN-SUFFIX,intercomassets.com
-DOMAIN-SUFFIX,intercomcdn.com
 DOMAIN-SUFFIX,keybase.io
 DOMAIN-SUFFIX,keybaseapi.com
+DOMAIN-SUFFIX,mail.com
+DOMAIN-SUFFIX,ui-portal.de
+DOMAIN-SUFFIX,uicdn.com
+DOMAIN-SUFFIX,uimserv.net
+DOMAIN-SUFFIX,fbmessenger.com
+DOMAIN-SUFFIX,m.me
+DOMAIN-SUFFIX,messenger.com
+DOMAIN-SUFFIX,nbabot.net
+DOMAIN-SUFFIX,nicegram.app
+DOMAIN-SUFFIX,nicegram.cloud
+DOMAIN-SUFFIX,myteamspeak.com
+DOMAIN-SUFFIX,teamspeak.com
+DOMAIN-SUFFIX,teamspeak-services.com
+DOMAIN-SUFFIX,freenode.net
 DOMAIN-SUFFIX,linemobile.com
 DOMAIN-SUFFIX,lin.ee
 DOMAIN-SUFFIX,line-apps-beta.com
@@ -59,10 +69,6 @@ DOMAIN-SUFFIX,linegame.jp
 DOMAIN-SUFFIX,gcld-line.com
 DOMAIN-SUFFIX,linemyshop.com
 DOMAIN-SUFFIX,lineshoppingseller.com
-DOMAIN-SUFFIX,mail.com
-DOMAIN-SUFFIX,ui-portal.de
-DOMAIN-SUFFIX,uicdn.com
-DOMAIN-SUFFIX,uimserv.net
 DOMAIN-SUFFIX,pm.me
 DOMAIN-SUFFIX,proton.me
 DOMAIN-SUFFIX,protonmail.ch
@@ -72,11 +78,20 @@ DOMAIN-SUFFIX,protontech.ch
 DOMAIN-SUFFIX,protonvpn.ch
 DOMAIN-SUFFIX,protonvpn.com
 DOMAIN-SUFFIX,protonweb.com
-DOMAIN-SUFFIX,viber.com
-DOMAIN-SUFFIX,viber.co
-DOMAIN-SUFFIX,viber.me
-DOMAIN-SUFFIX,vbcdn.com
-DOMAIN-SUFFIX,vbcdn.net
+DOMAIN-SUFFIX,slack-core.com
+DOMAIN-SUFFIX,slack-edge.com
+DOMAIN-SUFFIX,slack-files.com
+DOMAIN-SUFFIX,slack-imgs.com
+DOMAIN-SUFFIX,slack-msgs.com
+DOMAIN-SUFFIX,slack-redir.net
+DOMAIN-SUFFIX,slack.com
+DOMAIN-SUFFIX,slackb.com
+DOMAIN-SUFFIX,slackcertified.com
+DOMAIN-SUFFIX,slackdemo.com
+DOMAIN-SUFFIX,slackhq.com
+DOMAIN-SUFFIX,clubhouse.com
+DOMAIN-SUFFIX,clubhouseapi.com
+DOMAIN-SUFFIX,joinclubhouse.com
 DOMAIN-SUFFIX,signal.art
 DOMAIN-SUFFIX,signal.group
 DOMAIN-SUFFIX,signal.link
@@ -85,10 +100,7 @@ DOMAIN-SUFFIX,signal.tube
 DOMAIN-SUFFIX,signal.org
 DOMAIN-SUFFIX,signalusers.org
 DOMAIN-SUFFIX,whispersystems.org
-DOMAIN-SUFFIX,myteamspeak.com
-DOMAIN-SUFFIX,discord.co
-DOMAIN-SUFFIX,dis.gd
-DOMAIN-SUFFIX,arewereadyyet.com
+DOMAIN-SUFFIX,cdn-telegram.org
 DOMAIN-SUFFIX,comments.app
 DOMAIN-SUFFIX,contest.com
 DOMAIN-SUFFIX,fragment.com
@@ -109,11 +121,17 @@ DOMAIN-SUFFIX,ton.org
 DOMAIN-SUFFIX,toncenter.com
 DOMAIN-SUFFIX,tx.me
 DOMAIN-SUFFIX,usercontent.dev
-DOMAIN-SUFFIX,clubhouse.com
-DOMAIN-SUFFIX,clubhouseapi.com
-DOMAIN-SUFFIX,joinclubhouse.com
-DOMAIN-SUFFIX,nicegram.app
-DOMAIN-SUFFIX,nicegram.cloud
+DOMAIN-SUFFIX,wa.me
+DOMAIN-SUFFIX,whatsapp-plus.info
+DOMAIN-SUFFIX,whatsapp-plus.me
+DOMAIN-SUFFIX,whatsapp-plus.net
+DOMAIN-SUFFIX,whatsapp.cc
+DOMAIN-SUFFIX,whatsapp.com
+DOMAIN-SUFFIX,whatsapp.info
+DOMAIN-SUFFIX,whatsapp.net
+DOMAIN-SUFFIX,whatsapp.org
+DOMAIN-SUFFIX,whatsapp.tv
+DOMAIN-SUFFIX,whatsappbrand.com
 DOMAIN-SUFFIX,fluxer.app
 DOMAIN-SUFFIX,fluxer.com
 DOMAIN-SUFFIX,fluxer.dev
@@ -125,8 +143,11 @@ DOMAIN-SUFFIX,fluxerapp.com
 DOMAIN-SUFFIX,fluxerstatus.com
 DOMAIN-SUFFIX,fluxerstatic.com
 DOMAIN-SUFFIX,fluxerusercontent.com
-DOMAIN-SUFFIX,freenode.net
-DOMAIN-SUFFIX,cdn-telegram.org
+DOMAIN-SUFFIX,intercom.com
+DOMAIN-SUFFIX,intercom.io
+DOMAIN-SUFFIX,intercomassets.com
+DOMAIN-SUFFIX,intercomcdn.com
+DOMAIN-SUFFIX,arewereadyyet.com
 DOMAIN-SUFFIX,cinny.in
 DOMAIN-SUFFIX,element.io
 DOMAIN-SUFFIX,fluffychat.im
@@ -135,33 +156,12 @@ DOMAIN-SUFFIX,matrix.to
 DOMAIN-SUFFIX,modular.im
 DOMAIN-SUFFIX,riot.im
 DOMAIN-SUFFIX,vector.im
-DOMAIN-SUFFIX,fbmessenger.com
-DOMAIN-SUFFIX,m.me
-DOMAIN-SUFFIX,messenger.com
-DOMAIN-SUFFIX,nbabot.net
-DOMAIN-SUFFIX,slack-core.com
-DOMAIN-SUFFIX,slack-edge.com
-DOMAIN-SUFFIX,slack-files.com
-DOMAIN-SUFFIX,slack-imgs.com
-DOMAIN-SUFFIX,slack-msgs.com
-DOMAIN-SUFFIX,slack-redir.net
-DOMAIN-SUFFIX,slack.com
-DOMAIN-SUFFIX,slackb.com
-DOMAIN-SUFFIX,slackcertified.com
-DOMAIN-SUFFIX,slackdemo.com
-DOMAIN-SUFFIX,slackhq.com
 DOMAIN-SUFFIX,temp-mail.org
-DOMAIN-SUFFIX,wa.me
-DOMAIN-SUFFIX,whatsapp-plus.info
-DOMAIN-SUFFIX,whatsapp-plus.me
-DOMAIN-SUFFIX,whatsapp-plus.net
-DOMAIN-SUFFIX,teamspeak-services.com
-DOMAIN-SUFFIX,whatsapp.com
-DOMAIN-SUFFIX,whatsapp.info
-DOMAIN-SUFFIX,whatsapp.net
-DOMAIN-SUFFIX,whatsapp.org
-DOMAIN-SUFFIX,whatsapp.tv
-DOMAIN-SUFFIX,whatsappbrand.com
+DOMAIN-SUFFIX,viber.com
+DOMAIN-SUFFIX,viber.co
+DOMAIN-SUFFIX,viber.me
+DOMAIN-SUFFIX,vbcdn.com
+DOMAIN-SUFFIX,vbcdn.net
 DOMAIN-SUFFIX,linefriends.com.tw
 DOMAIN-SUFFIX,line.naver.jp
 DOMAIN-SUFFIX,s-bid.rmp.rakuten.com
