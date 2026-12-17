@@ -1,15 +1,15 @@
 # NAME: category-games-cn
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-16 18:01:40
+# UPDATED: 2026-12-17 10:56:44
 # TOTAL: 198
 # DOMAIN: 2
 # DOMAIN-SUFFIX: 195
 
 DOMAIN,end-api.shallow.ink
 DOMAIN,end.shallow.ink
-DOMAIN-SUFFIX,bhsr.com
-DOMAIN-SUFFIX,i3839.com
+DOMAIN-SUFFIX,3839vc.com
+DOMAIN-SUFFIX,shyxhy.com
 DOMAIN-SUFFIX,37wanimg.com
 DOMAIN-SUFFIX,7k7k.com
 DOMAIN-SUFFIX,9xgame.com
@@ -40,7 +40,7 @@ DOMAIN-SUFFIX,wmupd.com
 DOMAIN-SUFFIX,lezi.com
 DOMAIN-SUFFIX,ledu.com
 DOMAIN-SUFFIX,longtugame.com
-DOMAIN-SUFFIX,yuanshen.com
+DOMAIN-SUFFIX,4399.cn
 DOMAIN-SUFFIX,morefreegame.com
 DOMAIN-SUFFIX,nalrer.cn
 DOMAIN-SUFFIX,tuyoo.com
@@ -61,9 +61,9 @@ DOMAIN-SUFFIX,tgprocs.net
 DOMAIN-SUFFIX,wahlap.net
 DOMAIN-SUFFIX,7road.com
 DOMAIN-SUFFIX,wan.com
-DOMAIN-SUFFIX,tiancitycdn.com
-DOMAIN-SUFFIX,tiancity.com
-DOMAIN-SUFFIX,yeyoucdn.com
+DOMAIN-SUFFIX,biligame.net
+DOMAIN-SUFFIX,biligame.com
+DOMAIN-SUFFIX,biligame.co
 DOMAIN-SUFFIX,winegame.net
 DOMAIN-SUFFIX,wo1wan.com
 DOMAIN-SUFFIX,ycgame.com
@@ -71,28 +71,6 @@ DOMAIN-SUFFIX,yjwujian.cn
 DOMAIN-SUFFIX,yysls.cn
 DOMAIN-SUFFIX,zt-g.com
 DOMAIN-SUFFIX,ztgame.com
-DOMAIN-SUFFIX,9game.cn
-DOMAIN-SUFFIX,aligames.com
-DOMAIN-SUFFIX,jiaoyimao.cn
-DOMAIN-SUFFIX,jiaoyimao.com
-DOMAIN-SUFFIX,lingxigames.com
-DOMAIN-SUFFIX,cowlevel.net
-DOMAIN-SUFFIX,cdncl.net
-DOMAIN-SUFFIX,dobest.com
-DOMAIN-SUFFIX,langrenclub.com
-DOMAIN-SUFFIX,sanguosha.cn
-DOMAIN-SUFFIX,sanguosha.com
-DOMAIN-SUFFIX,xhlsgs.com
-DOMAIN-SUFFIX,xinwuji.com
-DOMAIN-SUFFIX,yokagames.com
-DOMAIN-SUFFIX,yokaverse.com
-DOMAIN-SUFFIX,zhuoyou.com
-DOMAIN-SUFFIX,bilibiligame.cn
-DOMAIN-SUFFIX,bilibiligame.co
-DOMAIN-SUFFIX,bilibiligame.net
-DOMAIN-SUFFIX,biligame.co
-DOMAIN-SUFFIX,biligame.com
-DOMAIN-SUFFIX,biligame.net
 DOMAIN-SUFFIX,mhystatic.com
 DOMAIN-SUFFIX,mhyurl.cn
 DOMAIN-SUFFIX,mihayo.com
@@ -104,28 +82,19 @@ DOMAIN-SUFFIX,mihoyomall.com
 DOMAIN-SUFFIX,miyoushe.com
 DOMAIN-SUFFIX,benghuai.com
 DOMAIN-SUFFIX,bh3.com
-DOMAIN-SUFFIX,4399.cn
-DOMAIN-SUFFIX,37wan.net
-DOMAIN-SUFFIX,lovengame.com
+DOMAIN-SUFFIX,bhsr.com
+DOMAIN-SUFFIX,themisweeps.com
+DOMAIN-SUFFIX,yuanshen.com
 DOMAIN-SUFFIX,juequling.com
-DOMAIN-SUFFIX,sl916.com
-DOMAIN-SUFFIX,hero.com
-DOMAIN-SUFFIX,herogame.com
-DOMAIN-SUFFIX,heroesports.com
-DOMAIN-SUFFIX,shyxhy.com
-DOMAIN-SUFFIX,yingxiong.com
-DOMAIN-SUFFIX,seasungames.cn
-DOMAIN-SUFFIX,seasungames.com
-DOMAIN-SUFFIX,seasunwbl.com
-DOMAIN-SUFFIX,xishanju.com
-DOMAIN-SUFFIX,xoyo.com
-DOMAIN-SUFFIX,xoyocdn.com
-DOMAIN-SUFFIX,cbjq.com
-DOMAIN-SUFFIX,testplus.cn
-DOMAIN-SUFFIX,vrzwk.cn
-DOMAIN-SUFFIX,vrzwk.com
-DOMAIN-SUFFIX,vrzwk.net
-DOMAIN-SUFFIX,vrzwk.top
+DOMAIN-SUFFIX,dobest.com
+DOMAIN-SUFFIX,langrenclub.com
+DOMAIN-SUFFIX,sanguosha.cn
+DOMAIN-SUFFIX,sanguosha.com
+DOMAIN-SUFFIX,xhlsgs.com
+DOMAIN-SUFFIX,xinwuji.com
+DOMAIN-SUFFIX,yokagames.com
+DOMAIN-SUFFIX,yokaverse.com
+DOMAIN-SUFFIX,zhuoyou.com
 DOMAIN-SUFFIX,3304399.com
 DOMAIN-SUFFIX,3304399.net
 DOMAIN-SUFFIX,3839.com
@@ -135,9 +104,9 @@ DOMAIN-SUFFIX,3839app.net
 DOMAIN-SUFFIX,3839img.com
 DOMAIN-SUFFIX,3839pay.com
 DOMAIN-SUFFIX,3839pic.com
-DOMAIN-SUFFIX,3839vc.com
-DOMAIN-SUFFIX,3839video.com
-DOMAIN-SUFFIX,37.com
+DOMAIN-SUFFIX,guoping123.com
+DOMAIN-SUFFIX,37wan.net
+DOMAIN-SUFFIX,lovengame.com
 DOMAIN-SUFFIX,4399.com
 DOMAIN-SUFFIX,4399.net
 DOMAIN-SUFFIX,4399api.com
@@ -168,9 +137,9 @@ DOMAIN-SUFFIX,buke999.com
 DOMAIN-SUFFIX,bx1k.com
 DOMAIN-SUFFIX,edu4399.com
 DOMAIN-SUFFIX,funnycore.com
-DOMAIN-SUFFIX,guoping123.com
+DOMAIN-SUFFIX,37.com
 DOMAIN-SUFFIX,haohaowan.net
-DOMAIN-SUFFIX,themisweeps.com
+DOMAIN-SUFFIX,i3839.com
 DOMAIN-SUFFIX,ihykb.com
 DOMAIN-SUFFIX,img4399.com
 DOMAIN-SUFFIX,mail4399.com
@@ -197,6 +166,37 @@ DOMAIN-SUFFIX,changyou.com
 DOMAIN-SUFFIX,cy.com
 DOMAIN-SUFFIX,playcool.com
 DOMAIN-SUFFIX,yeyou.com
+DOMAIN-SUFFIX,yeyoucdn.com
+DOMAIN-SUFFIX,hero.com
+DOMAIN-SUFFIX,herogame.com
+DOMAIN-SUFFIX,heroesports.com
+DOMAIN-SUFFIX,3839video.com
+DOMAIN-SUFFIX,yingxiong.com
+DOMAIN-SUFFIX,tiancity.com
+DOMAIN-SUFFIX,tiancitycdn.com
+DOMAIN-SUFFIX,sl916.com
+DOMAIN-SUFFIX,cowlevel.net
+DOMAIN-SUFFIX,cdncl.net
+DOMAIN-SUFFIX,seasungames.cn
+DOMAIN-SUFFIX,seasungames.com
+DOMAIN-SUFFIX,seasunwbl.com
+DOMAIN-SUFFIX,xishanju.com
+DOMAIN-SUFFIX,xoyo.com
+DOMAIN-SUFFIX,xoyocdn.com
+DOMAIN-SUFFIX,cbjq.com
+DOMAIN-SUFFIX,testplus.cn
+DOMAIN-SUFFIX,vrzwk.cn
+DOMAIN-SUFFIX,vrzwk.com
+DOMAIN-SUFFIX,vrzwk.net
+DOMAIN-SUFFIX,vrzwk.top
+DOMAIN-SUFFIX,9game.cn
+DOMAIN-SUFFIX,aligames.com
+DOMAIN-SUFFIX,jiaoyimao.cn
+DOMAIN-SUFFIX,jiaoyimao.com
+DOMAIN-SUFFIX,lingxigames.com
+DOMAIN-SUFFIX,bilibiligame.cn
+DOMAIN-SUFFIX,bilibiligame.co
+DOMAIN-SUFFIX,bilibiligame.net
 DOMAIN-SUFFIX,tgk-wcaime.wahlap.com
 DOMAIN-SUFFIX,nikkigames.com.cn
 DOMAIN-SUFFIX,37.com.cn

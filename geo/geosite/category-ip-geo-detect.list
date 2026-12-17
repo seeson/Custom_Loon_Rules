@@ -1,14 +1,15 @@
 # NAME: category-ip-geo-detect
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-16 18:01:42
-# TOTAL: 1704
-# DOMAIN: 121
+# UPDATED: 2026-12-17 10:56:46
+# TOTAL: 1705
+# DOMAIN: 122
 # DOMAIN-SUFFIX: 1583
 
 DOMAIN,2ip.kamensky-lab.ru
 DOMAIN,2ip.telecom24.link
 DOMAIN,am.i.mullvad.net
+DOMAIN,api.beacondb.net
 DOMAIN,check.torproject.org
 DOMAIN,checkip.amazonaws.com
 DOMAIN,checkip.dns.he.net
