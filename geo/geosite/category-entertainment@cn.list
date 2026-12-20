@@ -1,11 +1,14 @@
 # NAME: category-entertainment@cn
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-19 09:48:41
+# UPDATED: 2026-12-20 09:34:11
 # TOTAL: 107
 # DOMAIN: 63
 # DOMAIN-SUFFIX: 42
 
+DOMAIN-SUFFIX,shanghaidisneyresort.com
+DOMAIN,amp-api.podcasts.apple.com
+DOMAIN,podcasts.apple.com
 DOMAIN-SUFFIX,apple-itunes.cn
 DOMAIN-SUFFIX,itunes-apple.cn
 DOMAIN-SUFFIX,itunesapple.cn
@@ -60,11 +63,9 @@ DOMAIN,itunes-apple.com.akadns.net
 DOMAIN,itunes.apple.com
 DOMAIN,itunesconnect.apple.com
 DOMAIN,osxapps.itunes.g.aaplimg.com
-DOMAIN-SUFFIX,shanghaidisneyresort.com
-DOMAIN-REGEX,^cdn\d-epicgames-\d+\.file\.myqcloud\.com$
-DOMAIN-REGEX,^epicgames-download\d-\d+\.file\.myqcloud\.com$
-DOMAIN-SUFFIX,yostar.cn
+DOMAIN,gog.qtlglb.com
 DOMAIN-SUFFIX,xboxlive.cn
+DOMAIN-SUFFIX,yostar.cn
 DOMAIN-SUFFIX,legendofzelda.cn
 DOMAIN-SUFFIX,legendofzelda.com.cn
 DOMAIN-SUFFIX,miitomo.com.cn
@@ -98,8 +99,11 @@ DOMAIN,lv.queniujq.cn
 DOMAIN,xz.pphimalayanrt.com
 DOMAIN-SUFFIX,steamchina.com
 DOMAIN-SUFFIX,gstore.val.manlaxy.com
+DOMAIN-REGEX,^cdn\d-epicgames-\d+\.file\.myqcloud\.com$
+DOMAIN-REGEX,^epicgames-download\d-\d+\.file\.myqcloud\.com$
 DOMAIN-SUFFIX,bluearchive-cn.com
-DOMAIN,gog.qtlglb.com
+DOMAIN-SUFFIX,amazonprimevideo.cn
+DOMAIN-SUFFIX,amazonprimevideo.com.cn
 DOMAIN,amp-api-edge.media.apple.com
 DOMAIN,amp-api-edge.music.apple.com
 DOMAIN,amp-api.music.apple.com
@@ -108,8 +112,4 @@ DOMAIN,music.apple.com
 DOMAIN,musicstatus.music.apple.com
 DOMAIN,play.music.apple.com
 DOMAIN,speedysub.music.apple.com
-DOMAIN-SUFFIX,amazonprimevideo.cn
-DOMAIN-SUFFIX,amazonprimevideo.com.cn
 DOMAIN-SUFFIX,ggpht.cn
-DOMAIN,amp-api.podcasts.apple.com
-DOMAIN,podcasts.apple.com
