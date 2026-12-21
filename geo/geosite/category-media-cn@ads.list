@@ -1,7 +1,7 @@
 # NAME: category-media-cn@ads
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-20 09:34:19
+# UPDATED: 2026-12-21 09:43:48
 # TOTAL: 18
 # DOMAIN-SUFFIX: 18
 
@@ -21,5 +21,5 @@ DOMAIN-SUFFIX,qpb.sohu.com
 DOMAIN-SUFFIX,qpb1.sohu.com
 DOMAIN-SUFFIX,reke.at.sohu.com
 DOMAIN-SUFFIX,track.sohu.com
-DOMAIN-SUFFIX,adx.36kr.com
 DOMAIN-SUFFIX,ad.cctv.com
+DOMAIN-SUFFIX,adx.36kr.com

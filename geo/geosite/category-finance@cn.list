@@ -1,17 +1,17 @@
 # NAME: category-finance@cn
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-20 09:34:12
+# UPDATED: 2026-12-21 09:43:40
 # TOTAL: 28
 # DOMAIN-SUFFIX: 28
 
+DOMAIN-SUFFIX,ifastps.com.cn
 DOMAIN-SUFFIX,mastercard.cn
 DOMAIN-SUFFIX,mastercard.com.cn
 DOMAIN-SUFFIX,priceless.com.cn
 DOMAIN-SUFFIX,pricelessbeijing.cn
 DOMAIN-SUFFIX,pricelessbeijing.com.cn
 DOMAIN-SUFFIX,travelex.com.cn
-DOMAIN-SUFFIX,ifastps.com.cn
 DOMAIN-SUFFIX,visa.cn
 DOMAIN-SUFFIX,visa.com.cn
 DOMAIN-SUFFIX,financialsoccer.com.cn
