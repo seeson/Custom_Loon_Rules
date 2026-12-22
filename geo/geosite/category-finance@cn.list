@@ -1,10 +1,22 @@
 # NAME: category-finance@cn
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-21 09:43:40
+# UPDATED: 2026-12-22 11:37:53
 # TOTAL: 28
 # DOMAIN-SUFFIX: 28
 
+DOMAIN-SUFFIX,anfutong.cn
+DOMAIN-SUFFIX,anfutong.com.cn
+DOMAIN-SUFFIX,beibao.cn
+DOMAIN-SUFFIX,beibao.com.cn
+DOMAIN-SUFFIX,paypal.com.cn
+DOMAIN-SUFFIX,paypal.net.cn
+DOMAIN-SUFFIX,paypal.org.cn
+DOMAIN-SUFFIX,paypalcommunity.cn
+DOMAIN-SUFFIX,paypalhere.cn
+DOMAIN-SUFFIX,paypalhere.com.cn
+DOMAIN-SUFFIX,xn--bnq297cix3a.cn
+DOMAIN-SUFFIX,xoom.net.cn
 DOMAIN-SUFFIX,ifastps.com.cn
 DOMAIN-SUFFIX,mastercard.cn
 DOMAIN-SUFFIX,mastercard.com.cn
@@ -21,15 +33,3 @@ DOMAIN-SUFFIX,visainfinite.cn
 DOMAIN-SUFFIX,visapay.cn
 DOMAIN-SUFFIX,visaplatinum.cn
 DOMAIN-SUFFIX,visaplatinum.com.cn
-DOMAIN-SUFFIX,anfutong.cn
-DOMAIN-SUFFIX,anfutong.com.cn
-DOMAIN-SUFFIX,beibao.cn
-DOMAIN-SUFFIX,beibao.com.cn
-DOMAIN-SUFFIX,paypal.com.cn
-DOMAIN-SUFFIX,paypal.net.cn
-DOMAIN-SUFFIX,paypal.org.cn
-DOMAIN-SUFFIX,paypalcommunity.cn
-DOMAIN-SUFFIX,paypalhere.cn
-DOMAIN-SUFFIX,paypalhere.com.cn
-DOMAIN-SUFFIX,xn--bnq297cix3a.cn
-DOMAIN-SUFFIX,xoom.net.cn

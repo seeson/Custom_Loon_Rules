@@ -1,7 +1,7 @@
 # NAME: category-cdn-cn
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-21 09:43:27
+# UPDATED: 2026-12-22 11:37:47
 # TOTAL: 99
 # DOMAIN-SUFFIX: 99
 
@@ -12,6 +12,41 @@ DOMAIN-SUFFIX,funcdn.com
 DOMAIN-SUFFIX,hydun.com
 DOMAIN-SUFFIX,jiashule.com
 DOMAIN-SUFFIX,jiasule.com
+DOMAIN-SUFFIX,aicdn.com
+DOMAIN-SUFFIX,upai.com
+DOMAIN-SUFFIX,upaiyun.com
+DOMAIN-SUFFIX,upcdn.net
+DOMAIN-SUFFIX,upyun.com
+DOMAIN-SUFFIX,oncdp.com
+DOMAIN-SUFFIX,51cdn.com
+DOMAIN-SUFFIX,8686c.com
+DOMAIN-SUFFIX,cdn20.com
+DOMAIN-SUFFIX,cdn30.org
+DOMAIN-SUFFIX,cdnmg.com
+DOMAIN-SUFFIX,chinanetcenter.com
+DOMAIN-SUFFIX,lxdns.cn
+DOMAIN-SUFFIX,lxdns.com
+DOMAIN-SUFFIX,lxdns.info
+DOMAIN-SUFFIX,lxdns.net
+DOMAIN-SUFFIX,lxdns.org
+DOMAIN-SUFFIX,mwcdns.com
+DOMAIN-SUFFIX,mwcloudcdn.com
+DOMAIN-SUFFIX,npsv6.com
+DOMAIN-SUFFIX,ourdvsss.com
+DOMAIN-SUFFIX,qtlcdn.cn
+DOMAIN-SUFFIX,qtlcdn.com
+DOMAIN-SUFFIX,qtlcdn.net
+DOMAIN-SUFFIX,speedws.info
+DOMAIN-SUFFIX,speedws.org
+DOMAIN-SUFFIX,wangsu.com
+DOMAIN-SUFFIX,wscdns.com
+DOMAIN-SUFFIX,wscdns.info
+DOMAIN-SUFFIX,wscdns.org
+DOMAIN-SUFFIX,wsdvs.com
+DOMAIN-SUFFIX,wsglb.com
+DOMAIN-SUFFIX,wsglb.net
+DOMAIN-SUFFIX,wswebcdn.com
+DOMAIN-SUFFIX,wswebpic.com
 DOMAIN-SUFFIX,baishan.com
 DOMAIN-SUFFIX,baishancdnx.cn
 DOMAIN-SUFFIX,baishancloud.com
@@ -48,41 +83,6 @@ DOMAIN-SUFFIX,qnsdk.com
 DOMAIN-SUFFIX,qnssl.com
 DOMAIN-SUFFIX,staticfile.net
 DOMAIN-SUFFIX,staticfile.org
-DOMAIN-SUFFIX,aicdn.com
-DOMAIN-SUFFIX,upai.com
-DOMAIN-SUFFIX,upaiyun.com
-DOMAIN-SUFFIX,upcdn.net
-DOMAIN-SUFFIX,upyun.com
-DOMAIN-SUFFIX,oncdp.com
-DOMAIN-SUFFIX,51cdn.com
-DOMAIN-SUFFIX,8686c.com
-DOMAIN-SUFFIX,cdn20.com
-DOMAIN-SUFFIX,cdn30.org
-DOMAIN-SUFFIX,cdnmg.com
-DOMAIN-SUFFIX,chinanetcenter.com
-DOMAIN-SUFFIX,lxdns.cn
-DOMAIN-SUFFIX,lxdns.com
-DOMAIN-SUFFIX,lxdns.info
-DOMAIN-SUFFIX,lxdns.net
-DOMAIN-SUFFIX,lxdns.org
-DOMAIN-SUFFIX,mwcdns.com
-DOMAIN-SUFFIX,mwcloudcdn.com
-DOMAIN-SUFFIX,npsv6.com
-DOMAIN-SUFFIX,ourdvsss.com
-DOMAIN-SUFFIX,qtlcdn.cn
-DOMAIN-SUFFIX,qtlcdn.com
-DOMAIN-SUFFIX,qtlcdn.net
-DOMAIN-SUFFIX,speedws.info
-DOMAIN-SUFFIX,speedws.org
-DOMAIN-SUFFIX,wangsu.com
-DOMAIN-SUFFIX,wscdns.com
-DOMAIN-SUFFIX,wscdns.info
-DOMAIN-SUFFIX,wscdns.org
-DOMAIN-SUFFIX,wsdvs.com
-DOMAIN-SUFFIX,wsglb.com
-DOMAIN-SUFFIX,wsglb.net
-DOMAIN-SUFFIX,wswebcdn.com
-DOMAIN-SUFFIX,wswebpic.com
 DOMAIN-SUFFIX,dfyun.com.cn
 DOMAIN-SUFFIX,fastcdn.com.cn
 DOMAIN-SUFFIX,cf-china.info

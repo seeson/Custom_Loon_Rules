@@ -1,7 +1,7 @@
 # NAME: category-dev@cn
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-21 09:43:32
+# UPDATED: 2026-12-22 11:37:50
 # TOTAL: 25
 # DOMAIN: 16
 # DOMAIN-SUFFIX: 9
@@ -25,9 +25,9 @@ DOMAIN-SUFFIX,researchkit.cn
 DOMAIN-SUFFIX,researchkit.com.cn
 DOMAIN-SUFFIX,swiftui.cn
 DOMAIN-SUFFIX,swiftui.com.cn
+DOMAIN,cdn.ampproject.org
 DOMAIN-SUFFIX,microsoftreactor.cn
 DOMAIN-SUFFIX,microsoftreactor.com.cn
 DOMAIN-SUFFIX,reactorms.com.cn
 DOMAIN,download.visualstudio.microsoft.com
 DOMAIN,vscode.download.prss.microsoft.com
-DOMAIN,cdn.ampproject.org
