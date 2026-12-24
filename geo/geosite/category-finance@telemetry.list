@@ -1,9 +1,9 @@
 # NAME: category-finance@telemetry
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-23 11:00:43
+# UPDATED: 2026-12-24 10:59:08
 # TOTAL: 2
 # DOMAIN-SUFFIX: 2
 
-DOMAIN-SUFFIX,paypalbeacon.com
 DOMAIN-SUFFIX,clickstream.sberbank.ru
+DOMAIN-SUFFIX,paypalbeacon.com

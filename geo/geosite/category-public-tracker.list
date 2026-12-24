@@ -1,9 +1,9 @@
 # NAME: category-public-tracker
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-23 11:00:53
-# TOTAL: 262
-# DOMAIN: 190
+# UPDATED: 2026-12-24 10:59:17
+# TOTAL: 269
+# DOMAIN: 197
 # DOMAIN-SUFFIX: 72
 
 DOMAIN,0d.kebhana.mx
@@ -196,6 +196,13 @@ DOMAIN,tracker.zum.bi
 DOMAIN,ttk2.nbaonlineservice.com
 DOMAIN,udp-tracker.shittyurl.org
 DOMAIN,xtremewrestlingtorrents.net
+DOMAIN,dht.ftorrent.com
+DOMAIN,dht.libtorrent.org
+DOMAIN,dht.transmissionbt.com
+DOMAIN,dht.wifi.pps.univ-paris-diderot.fr
+DOMAIN,router.bittorrent.com
+DOMAIN,router.bt.ouinet.work
+DOMAIN,router.utorrent.com
 DOMAIN-SUFFIX,nyaatracker.com
 DOMAIN-SUFFIX,ohys.net
 DOMAIN-SUFFIX,213891.xyz

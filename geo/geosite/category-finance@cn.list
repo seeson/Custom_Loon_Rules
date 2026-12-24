@@ -1,26 +1,17 @@
 # NAME: category-finance@cn
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-23 11:00:43
+# UPDATED: 2026-12-24 10:59:07
 # TOTAL: 28
 # DOMAIN-SUFFIX: 28
 
-DOMAIN-SUFFIX,visa.cn
-DOMAIN-SUFFIX,visa.com.cn
-DOMAIN-SUFFIX,financialsoccer.com.cn
-DOMAIN-SUFFIX,practicalmoneyskills.cn
-DOMAIN-SUFFIX,practicalmoneyskills.com.cn
-DOMAIN-SUFFIX,visainfinite.cn
-DOMAIN-SUFFIX,visapay.cn
-DOMAIN-SUFFIX,visaplatinum.cn
-DOMAIN-SUFFIX,visaplatinum.com.cn
-DOMAIN-SUFFIX,ifastps.com.cn
 DOMAIN-SUFFIX,mastercard.cn
 DOMAIN-SUFFIX,mastercard.com.cn
 DOMAIN-SUFFIX,priceless.com.cn
 DOMAIN-SUFFIX,pricelessbeijing.cn
 DOMAIN-SUFFIX,pricelessbeijing.com.cn
 DOMAIN-SUFFIX,travelex.com.cn
+DOMAIN-SUFFIX,ifastps.com.cn
 DOMAIN-SUFFIX,anfutong.cn
 DOMAIN-SUFFIX,anfutong.com.cn
 DOMAIN-SUFFIX,beibao.cn
@@ -33,3 +24,12 @@ DOMAIN-SUFFIX,paypalhere.cn
 DOMAIN-SUFFIX,paypalhere.com.cn
 DOMAIN-SUFFIX,xn--bnq297cix3a.cn
 DOMAIN-SUFFIX,xoom.net.cn
+DOMAIN-SUFFIX,visa.cn
+DOMAIN-SUFFIX,visa.com.cn
+DOMAIN-SUFFIX,financialsoccer.com.cn
+DOMAIN-SUFFIX,practicalmoneyskills.cn
+DOMAIN-SUFFIX,practicalmoneyskills.com.cn
+DOMAIN-SUFFIX,visainfinite.cn
+DOMAIN-SUFFIX,visapay.cn
+DOMAIN-SUFFIX,visaplatinum.cn
+DOMAIN-SUFFIX,visaplatinum.com.cn

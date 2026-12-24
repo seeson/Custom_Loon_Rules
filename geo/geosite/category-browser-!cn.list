@@ -1,7 +1,7 @@
 # NAME: category-browser-!cn
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-23 11:00:35
+# UPDATED: 2026-12-24 10:58:58
 # TOTAL: 37
 # DOMAIN: 2
 # DOMAIN-SUFFIX: 35
@@ -14,7 +14,7 @@ DOMAIN-SUFFIX,pulsebrowser.app
 DOMAIN-SUFFIX,basilisk-browser.org
 DOMAIN-SUFFIX,brave.com
 DOMAIN-SUFFIX,bromite.org
-DOMAIN-SUFFIX,firefoxusercontent.com
+DOMAIN-SUFFIX,librewolf.net
 DOMAIN-SUFFIX,cromite.org
 DOMAIN-SUFFIX,decentr.net
 DOMAIN-SUFFIX,dothq.org
@@ -31,8 +31,6 @@ DOMAIN-SUFFIX,iridiumbrowser.de
 DOMAIN-SUFFIX,vivaldi.com
 DOMAIN-SUFFIX,waterfox.net
 DOMAIN-SUFFIX,zen-browser.app
-DOMAIN-SUFFIX,librewolf.dev
-DOMAIN-SUFFIX,librewolf.net
 DOMAIN-SUFFIX,torproject.org
 DOMAIN-SUFFIX,ceno.app
 DOMAIN-SUFFIX,censorship.no
@@ -42,4 +40,6 @@ DOMAIN-SUFFIX,firefox-portal-detection.com
 DOMAIN-SUFFIX,firefox.com
 DOMAIN-SUFFIX,firefox.hu
 DOMAIN-SUFFIX,firefoxtweetmachine.com
+DOMAIN-SUFFIX,firefoxusercontent.com
+DOMAIN-SUFFIX,librewolf.dev
 DOMAIN-SUFFIX,browser.kagi.com
