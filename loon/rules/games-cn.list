@@ -2,11 +2,10 @@
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
 # UPDATED: 2025-09-16 04:24:28 CST
-# DOMAIN: 26
-# DOMAIN-SUFFIX: 357
-# TOTAL: 383
+# DOMAIN: 21
+# DOMAIN-SUFFIX: 372
+# TOTAL: 393
 
-DOMAIN,alibaba.cdn.steampipe.steamcontent.com
 DOMAIN,assets1.xboxlive.cn
 DOMAIN,assets2.xboxlive.cn
 DOMAIN,blzdist-d3.necdn.leihuo.netease.com
@@ -15,18 +14,14 @@ DOMAIN,blzdist-hs.necdn.leihuo.netease.com
 DOMAIN,blzdist-ow.necdn.leihuo.netease.com
 DOMAIN,blzdist-phx.necdn.leihuo.netease.com
 DOMAIN,blzdist-wow.necdn.leihuo.netease.com
-DOMAIN,cdn-ali.content.steamchina.com
-DOMAIN,cdn-qc.content.steamchina.com
-DOMAIN,cdn-ws.content.steamchina.com
 DOMAIN,dl.delivery.mp.microsoft.com
-DOMAIN,dl.steam.clngaa.com
+DOMAIN,dl.steam.ksyna.com
 DOMAIN,end-api.shallow.ink
 DOMAIN,end.shallow.ink
 DOMAIN,epicgames-download1-1251447533.file.myqcloud.com
 DOMAIN,lv.queniujq.cn
 DOMAIN,st-bak.viv.wanwang.space
-DOMAIN,st.dl.bscstorage.net
-DOMAIN,st.dl.eccdnx.com
+DOMAIN,steampipe.steamcontent.tnkjmec.com
 DOMAIN,tlu.dl.delivery.mp.microsoft.com
 DOMAIN,trts.baishancdnx.cn
 DOMAIN,ubisoftconnect.eo-edgefunctions7.com
@@ -119,10 +114,15 @@ DOMAIN-SUFFIX,cdncl.net
 DOMAIN-SUFFIX,cgyouxi.com
 DOMAIN-SUFFIX,changyou.com
 DOMAIN-SUFFIX,chunithm.wahlap.com
+DOMAIN-SUFFIX,client-update.queniuqe.com
+DOMAIN-SUFFIX,cm.steampowered.com
 DOMAIN-SUFFIX,codm.com
 DOMAIN-SUFFIX,cowlevel.net
+DOMAIN-SUFFIX,csgo.com.cn
 DOMAIN-SUFFIX,cy.com
+DOMAIN-SUFFIX,dl.steam.clngaa.com
 DOMAIN-SUFFIX,dobest.com
+DOMAIN-SUFFIX,dota2.com.cn
 DOMAIN-SUFFIX,duoyi.com
 DOMAIN-SUFFIX,duoyigroup.cn
 DOMAIN-SUFFIX,duoyiwangluo.com
@@ -160,6 +160,7 @@ DOMAIN-SUFFIX,goto-game.net.cn
 DOMAIN-SUFFIX,goto-game.org
 DOMAIN-SUFFIX,gotolink.net
 DOMAIN-SUFFIX,gouhuo.qq.com
+DOMAIN-SUFFIX,gstore.val.manlaxy.com
 DOMAIN-SUFFIX,gtgres.com
 DOMAIN-SUFFIX,guaiku.com
 DOMAIN-SUFFIX,guoping123.com
@@ -294,8 +295,16 @@ DOMAIN-SUFFIX,skland.com
 DOMAIN-SUFFIX,skland.net
 DOMAIN-SUFFIX,skydweller.cn
 DOMAIN-SUFFIX,sl916.com
+DOMAIN-SUFFIX,st.dl.bscstorage.net
+DOMAIN-SUFFIX,st.dl.eccdnx.com
+DOMAIN-SUFFIX,st.dl.pinyuncloud.com
 DOMAIN-SUFFIX,steam302.xyz
+DOMAIN-SUFFIX,steamchina.com
+DOMAIN-SUFFIX,steamcontent.com
+DOMAIN-SUFFIX,steampowered.com.8686c.com
 DOMAIN-SUFFIX,steampp.net
+DOMAIN-SUFFIX,steamstatic.com.8686c.com
+DOMAIN-SUFFIX,steamusercontent.com
 DOMAIN-SUFFIX,supercellcommunity.cn
 DOMAIN-SUFFIX,supercellsupport.cn
 DOMAIN-SUFFIX,syxlgame.com
@@ -345,6 +354,7 @@ DOMAIN-SUFFIX,wegameplus.com
 DOMAIN-SUFFIX,werepository.com.cn
 DOMAIN-SUFFIX,winegame.net
 DOMAIN-SUFFIX,wmsj.cn
+DOMAIN-SUFFIX,wmsjsteam.com
 DOMAIN-SUFFIX,wmupd.com
 DOMAIN-SUFFIX,wo1wan.com
 DOMAIN-SUFFIX,wutheringwaves.cn
