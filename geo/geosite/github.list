@@ -1,15 +1,13 @@
 # NAME: github
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-16 17:00:44
-# DOMAIN: 33
+# UPDATED: 2026-12-25 07:49:56
+# DOMAIN: 31
 # DOMAIN-SUFFIX: 33
-# TOTAL: 66
+# TOTAL: 64
 
-DOMAIN,copilot-proxy.githubusercontent.com
 DOMAIN,copilot-telemetry-service.githubusercontent.com
 DOMAIN,copilot-telemetry.githubusercontent.com
-DOMAIN,copilot-workspace.githubnext.com
 DOMAIN,copilotprodattachments.blob.core.windows.net
 DOMAIN,github-api.arkoselabs.com
 DOMAIN,github-cloud.s3.amazonaws.com
