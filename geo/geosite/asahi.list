@@ -1,15 +1,15 @@
 # NAME: asahi
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-24 10:58:35
+# UPDATED: 2026-12-25 10:51:36
 # TOTAL: 7
 # DOMAIN: 1
 # DOMAIN-SUFFIX: 6
 
-DOMAIN,asahishimbun.sc.omtrdc.net
 DOMAIN-SUFFIX,aiasahi.jp
 DOMAIN-SUFFIX,asagaku.com
 DOMAIN-SUFFIX,asahi.com
 DOMAIN-SUFFIX,asahicom.jp
-DOMAIN-SUFFIX,nikkansports.com
 DOMAIN-SUFFIX,asakonet.co.jp
+DOMAIN-SUFFIX,nikkansports.com
+DOMAIN,asahishimbun.sc.omtrdc.net

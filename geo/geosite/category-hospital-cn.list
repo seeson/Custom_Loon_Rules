@@ -1,19 +1,19 @@
 # NAME: category-hospital-cn
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-24 10:59:11
+# UPDATED: 2026-12-25 10:52:41
 # TOTAL: 11
 # DOMAIN: 2
 # DOMAIN-SUFFIX: 9
 
-DOMAIN,hospital.pku.edu.cn
-DOMAIN,ss.bjmu.edu.cn
-DOMAIN-SUFFIX,fuwai.com
-DOMAIN-SUFFIX,pkuh6.cn
-DOMAIN-SUFFIX,yctdyy.com
-DOMAIN-SUFFIX,smuszh.com
+DOMAIN-SUFFIX,ba-hospital.com
 DOMAIN-SUFFIX,cd120.com
 DOMAIN-SUFFIX,cd120.info
+DOMAIN-SUFFIX,fuwai.com
 DOMAIN-SUFFIX,hnxzctec.com
-DOMAIN-SUFFIX,ba-hospital.com
+DOMAIN-SUFFIX,pkuh6.cn
 DOMAIN-SUFFIX,puh3.net.cn
+DOMAIN-SUFFIX,smuszh.com
+DOMAIN-SUFFIX,yctdyy.com
+DOMAIN,hospital.pku.edu.cn
+DOMAIN,ss.bjmu.edu.cn

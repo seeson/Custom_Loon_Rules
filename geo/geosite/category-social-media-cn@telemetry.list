@@ -1,9 +1,15 @@
 # NAME: category-social-media-cn@telemetry
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-24 10:59:20
-# TOTAL: 2
-# DOMAIN-SUFFIX: 2
+# UPDATED: 2026-12-25 10:52:58
+# TOTAL: 8
+# DOMAIN-SUFFIX: 8
 
+DOMAIN-SUFFIX,beacon.sina.com.cn
 DOMAIN-SUFFIX,crash2.zhihu.com
+DOMAIN-SUFFIX,log.sina.cn
+DOMAIN-SUFFIX,log2.sina.cn
+DOMAIN-SUFFIX,sbeacon.sina.com.cn
+DOMAIN-SUFFIX,slog.sina.cn
+DOMAIN-SUFFIX,slog.sina.com.cn
 DOMAIN-SUFFIX,zhihu-web-analytics.zhihu.com

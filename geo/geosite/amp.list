@@ -1,14 +1,14 @@
 # NAME: amp
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-24 10:58:28
+# UPDATED: 2026-12-25 10:51:24
 # TOTAL: 6
 # DOMAIN: 2
 # DOMAIN-SUFFIX: 4
 
-DOMAIN,amp.akamaized.net
 DOMAIN-SUFFIX,amp.dev
 DOMAIN-SUFFIX,ampproject.com
 DOMAIN-SUFFIX,ampproject.net
 DOMAIN-SUFFIX,ampproject.org
+DOMAIN,amp.akamaized.net
 DOMAIN,cdn.ampproject.org

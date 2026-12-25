@@ -1,7 +1,7 @@
 # NAME: category-ip-geo-detect@cn
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-24 10:59:12
+# UPDATED: 2026-12-25 10:52:42
 # TOTAL: 54
 # DOMAIN: 10
 # DOMAIN-SUFFIX: 44
@@ -46,6 +46,7 @@ DOMAIN-SUFFIX,ipw.cn
 DOMAIN-SUFFIX,myipinfo.cn
 DOMAIN-SUFFIX,pingip.cn
 DOMAIN-SUFFIX,seeip.cn
+DOMAIN-SUFFIX,testipv6.cn
 DOMAIN-SUFFIX,todetect.cn
 DOMAIN-SUFFIX,whatip.cn
 DOMAIN-SUFFIX,whatismyip.com.cn
@@ -59,4 +60,3 @@ DOMAIN,ipv6test.wcode.net
 DOMAIN,mip.chinaz.com
 DOMAIN,v6test.ipgg.cn
 DOMAIN,whois.pconline.com.cn
-DOMAIN-SUFFIX,testipv6.cn

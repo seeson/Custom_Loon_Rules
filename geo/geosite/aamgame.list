@@ -1,12 +1,12 @@
 # NAME: aamgame
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-24 10:58:17
+# UPDATED: 2026-12-25 10:51:07
 # TOTAL: 5
 # DOMAIN-SUFFIX: 5
 
-DOMAIN-SUFFIX,aamgame.net
 DOMAIN-SUFFIX,aamgame.com
 DOMAIN-SUFFIX,aamgame.mobi
+DOMAIN-SUFFIX,aamgame.net
 DOMAIN-SUFFIX,aamsmart.com
 DOMAIN-SUFFIX,singworld.net

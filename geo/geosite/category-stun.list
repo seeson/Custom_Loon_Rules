@@ -1,11 +1,12 @@
 # NAME: category-stun
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-24 10:59:21
+# UPDATED: 2026-12-25 10:52:59
 # TOTAL: 359
 # DOMAIN: 358
 # DOMAIN-SUFFIX: 1
 
+DOMAIN-SUFFIX,metered.live
 DOMAIN,iphone-stun.strato-iphone.de
 DOMAIN,numb.viagenie.ca
 DOMAIN,relay.webwormhole.io
@@ -364,4 +365,3 @@ DOMAIN,stun2.l.google.com
 DOMAIN,stun3.l.google.com
 DOMAIN,stun4.l.google.com
 DOMAIN,stunserver.org
-DOMAIN-SUFFIX,metered.live

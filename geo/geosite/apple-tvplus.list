@@ -1,11 +1,12 @@
 # NAME: apple-tvplus
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-24 10:58:33
+# UPDATED: 2026-12-25 10:51:32
 # TOTAL: 8
 # DOMAIN: 7
 # DOMAIN-SUFFIX: 1
 
+DOMAIN-SUFFIX,tv.apple.com
 DOMAIN,apple-tv-plus-press.apple.com
 DOMAIN,hls-amt.itunes.apple.com
 DOMAIN,hls.itunes.apple.com
@@ -13,4 +14,3 @@ DOMAIN,np-edge.itunes.apple.com
 DOMAIN,play-edge.itunes.apple.com
 DOMAIN,tv.applemusic.com
 DOMAIN,uts-api.itunes.apple.com
-DOMAIN-SUFFIX,tv.apple.com

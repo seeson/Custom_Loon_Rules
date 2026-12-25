@@ -1,18 +1,18 @@
 # NAME: category-pt@!cn
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-24 10:59:17
+# UPDATED: 2026-12-25 10:52:52
 # TOTAL: 11
 # DOMAIN-SUFFIX: 11
 
-DOMAIN-SUFFIX,myanonamouse.net
-DOMAIN-SUFFIX,nebulance.io
-DOMAIN-SUFFIX,torrentleech.cc
-DOMAIN-SUFFIX,torrentleech.org
-DOMAIN-SUFFIX,skyey2.com
-DOMAIN-SUFFIX,skyeysnow.com
+DOMAIN-SUFFIX,dmhy.best
+DOMAIN-SUFFIX,dmhy.org
 DOMAIN-SUFFIX,m-team.cc
 DOMAIN-SUFFIX,m-team.io
 DOMAIN-SUFFIX,mt.cc
-DOMAIN-SUFFIX,dmhy.best
-DOMAIN-SUFFIX,dmhy.org
+DOMAIN-SUFFIX,myanonamouse.net
+DOMAIN-SUFFIX,nebulance.io
+DOMAIN-SUFFIX,skyey2.com
+DOMAIN-SUFFIX,skyeysnow.com
+DOMAIN-SUFFIX,torrentleech.cc
+DOMAIN-SUFFIX,torrentleech.org

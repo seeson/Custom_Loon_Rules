@@ -1,7 +1,7 @@
 # NAME: 6park
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-24 10:58:17
+# UPDATED: 2026-12-25 10:51:05
 # TOTAL: 7
 # DOMAIN-SUFFIX: 7
 
@@ -9,6 +9,6 @@ DOMAIN-SUFFIX,6park.com
 DOMAIN-SUFFIX,6parkbbs.com
 DOMAIN-SUFFIX,6parknews.com
 DOMAIN-SUFFIX,cool18.com
-DOMAIN-SUFFIX,popo8.com
 DOMAIN-SUFFIX,parkvv.com
+DOMAIN-SUFFIX,popo8.com
 DOMAIN-SUFFIX,xwbo.com

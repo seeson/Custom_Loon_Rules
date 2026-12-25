@@ -1,11 +1,11 @@
 # NAME: asus
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-24 10:58:35
+# UPDATED: 2026-12-25 10:51:36
 # TOTAL: 4
 # DOMAIN-SUFFIX: 4
 
 DOMAIN-SUFFIX,asus.com
+DOMAIN-SUFFIX,asus.com.cn
 DOMAIN-SUFFIX,asuscloud.com
 DOMAIN-SUFFIX,asuswebstorage.com
-DOMAIN-SUFFIX,asus.com.cn

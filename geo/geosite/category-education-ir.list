@@ -1,17 +1,17 @@
 # NAME: category-education-ir
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-24 10:59:05
+# UPDATED: 2026-12-25 10:52:29
 # TOTAL: 10
 # DOMAIN-SUFFIX: 10
 
+DOMAIN-SUFFIX,done.ir
 DOMAIN-SUFFIX,faradars.org
 DOMAIN-SUFFIX,git.ir
+DOMAIN-SUFFIX,iranlms.org
 DOMAIN-SUFFIX,learnby.ir
 DOMAIN-SUFFIX,maktabkhooneh.org
+DOMAIN-SUFFIX,melotar.com
 DOMAIN-SUFFIX,newdars.com
 DOMAIN-SUFFIX,toplearn.com
-DOMAIN-SUFFIX,melotar.com
-DOMAIN-SUFFIX,done.ir
-DOMAIN-SUFFIX,iranlms.org
 DOMAIN-SUFFIX,webinarplus.online

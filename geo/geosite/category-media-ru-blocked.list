@@ -1,12 +1,13 @@
 # NAME: category-media-ru-blocked
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-24 10:59:13
+# UPDATED: 2026-12-25 10:52:44
 # TOTAL: 132
 # DOMAIN-SUFFIX: 132
 
-DOMAIN-SUFFIX,ozodi.org
-DOMAIN-SUFFIX,ovd.info
+DOMAIN-SUFFIX,24.kg
+DOMAIN-SUFFIX,9tv.co.il
+DOMAIN-SUFFIX,activatica.org
 DOMAIN-SUFFIX,agents.media
 DOMAIN-SUFFIX,arbatmedia.kz
 DOMAIN-SUFFIX,arsvest.ru
@@ -21,6 +22,7 @@ DOMAIN-SUFFIX,cherta.media
 DOMAIN-SUFFIX,chronicles.media
 DOMAIN-SUFFIX,colta.ru
 DOMAIN-SUFFIX,currenttime.tv
+DOMAIN-SUFFIX,cursorinfo.co.il
 DOMAIN-SUFFIX,cyxymu.info
 DOMAIN-SUFFIX,discours.io
 DOMAIN-SUFFIX,dovod.online
@@ -43,9 +45,9 @@ DOMAIN-SUFFIX,groza.media
 DOMAIN-SUFFIX,holod.media
 DOMAIN-SUFFIX,hromadske.ua
 DOMAIN-SUFFIX,idelreal.org
+DOMAIN-SUFFIX,interfax.com.ua
 DOMAIN-SUFFIX,istories.media
 DOMAIN-SUFFIX,itsmycity.ru
-DOMAIN-SUFFIX,zona.media
 DOMAIN-SUFFIX,kasparov.ru
 DOMAIN-SUFFIX,kavkaz-uzel.eu
 DOMAIN-SUFFIX,kavkazr.com
@@ -53,10 +55,8 @@ DOMAIN-SUFFIX,kedr.media
 DOMAIN-SUFFIX,korrespondent.net
 DOMAIN-SUFFIX,kovcheg.live
 DOMAIN-SUFFIX,krymr.com
-DOMAIN-SUFFIX,24.kg
-DOMAIN-SUFFIX,zerkalo.io
-DOMAIN-SUFFIX,zasekin.ru
-DOMAIN-SUFFIX,zahav.ru
+DOMAIN-SUFFIX,locals.md
+DOMAIN-SUFFIX,mbk-news.appspot.com
 DOMAIN-SUFFIX,mediazona.ca
 DOMAIN-SUFFIX,meduza.io
 DOMAIN-SUFFIX,metla.press
@@ -69,19 +69,19 @@ DOMAIN-SUFFIX,novayagazeta.eu
 DOMAIN-SUFFIX,novayagazeta.ru
 DOMAIN-SUFFIX,openmedia.io
 DOMAIN-SUFFIX,opposition-news.com
-DOMAIN-SUFFIX,paperpaper.ru
-DOMAIN-SUFFIX,activatica.org
-DOMAIN-SUFFIX,locals.md
+DOMAIN-SUFFIX,ovd.info
 DOMAIN-SUFFIX,ovdinfo.legal
+DOMAIN-SUFFIX,ozodi.org
+DOMAIN-SUFFIX,paperpaper.ru
 DOMAIN-SUFFIX,poligon.media
 DOMAIN-SUFFIX,polit.ru
-DOMAIN-SUFFIX,wonderzine.com
+DOMAIN-SUFFIX,portal.lviv.ua
 DOMAIN-SUFFIX,pravda.com
-DOMAIN-SUFFIX,votvot.tv
+DOMAIN-SUFFIX,pravda.com.ua
 DOMAIN-SUFFIX,proekt.media
 DOMAIN-SUFFIX,prosleduet.media
 DOMAIN-SUFFIX,provereno.media
-DOMAIN-SUFFIX,vot-tak.tv
+DOMAIN-SUFFIX,r4.err.ee
 DOMAIN-SUFFIX,radiosakharov.org
 DOMAIN-SUFFIX,rbc.ua
 DOMAIN-SUFFIX,realist.online
@@ -89,8 +89,8 @@ DOMAIN-SUFFIX,republic.ru
 DOMAIN-SUFFIX,rferl.org
 DOMAIN-SUFFIX,roar-review.com
 DOMAIN-SUFFIX,rucriminal.info
-DOMAIN-SUFFIX,voanews.com
-DOMAIN-SUFFIX,vesma.today
+DOMAIN-SUFFIX,rus.delfi.lv
+DOMAIN-SUFFIX,rus.jauns.lv
 DOMAIN-SUFFIX,sakhalin.info
 DOMAIN-SUFFIX,semnasem.org
 DOMAIN-SUFFIX,severreal.org
@@ -127,13 +127,13 @@ DOMAIN-SUFFIX,unian.net
 DOMAIN-SUFFIX,unian.ua
 DOMAIN-SUFFIX,usa.one
 DOMAIN-SUFFIX,verstka.media
-DOMAIN-SUFFIX,rus.jauns.lv
+DOMAIN-SUFFIX,vesma.today
 DOMAIN-SUFFIX,vesty.co.il
-DOMAIN-SUFFIX,rus.delfi.lv
-DOMAIN-SUFFIX,r4.err.ee
-DOMAIN-SUFFIX,pravda.com.ua
-DOMAIN-SUFFIX,portal.lviv.ua
-DOMAIN-SUFFIX,mbk-news.appspot.com
-DOMAIN-SUFFIX,interfax.com.ua
-DOMAIN-SUFFIX,cursorinfo.co.il
-DOMAIN-SUFFIX,9tv.co.il
+DOMAIN-SUFFIX,voanews.com
+DOMAIN-SUFFIX,vot-tak.tv
+DOMAIN-SUFFIX,votvot.tv
+DOMAIN-SUFFIX,wonderzine.com
+DOMAIN-SUFFIX,zahav.ru
+DOMAIN-SUFFIX,zasekin.ru
+DOMAIN-SUFFIX,zerkalo.io
+DOMAIN-SUFFIX,zona.media

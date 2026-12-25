@@ -1,12 +1,12 @@
 # NAME: apple@ads
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-24 10:58:34
+# UPDATED: 2026-12-25 10:51:33
 # TOTAL: 5
 # DOMAIN-SUFFIX: 5
 
 DOMAIN-SUFFIX,advertising.apple.com
 DOMAIN-SUFFIX,api-adservices.apple.com
-DOMAIN-SUFFIX,iadsdk.apple.com
 DOMAIN-SUFFIX,iad.apple.com
+DOMAIN-SUFFIX,iadsdk.apple.com
 DOMAIN-SUFFIX,qwapi.com

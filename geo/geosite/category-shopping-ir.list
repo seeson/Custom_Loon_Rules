@@ -1,18 +1,11 @@
 # NAME: category-shopping-ir
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-24 10:59:19
+# UPDATED: 2026-12-25 10:52:56
 # TOTAL: 15
 # DOMAIN-SUFFIX: 15
 
 DOMAIN-SUFFIX,digi-kala.com
-DOMAIN-SUFFIX,emalls.ir
-DOMAIN-SUFFIX,esam.ir
-DOMAIN-SUFFIX,janebi.com
-DOMAIN-SUFFIX,janebi.ir
-DOMAIN-SUFFIX,sheypoor.com
-DOMAIN-SUFFIX,torob.com
-DOMAIN-SUFFIX,zanbil.ir
 DOMAIN-SUFFIX,digikala.com
 DOMAIN-SUFFIX,digikalabusiness.com
 DOMAIN-SUFFIX,digikalajet.com
@@ -20,3 +13,10 @@ DOMAIN-SUFFIX,digistyle.com
 DOMAIN-SUFFIX,divar.cloud
 DOMAIN-SUFFIX,divar.ir
 DOMAIN-SUFFIX,divarcdn.com
+DOMAIN-SUFFIX,emalls.ir
+DOMAIN-SUFFIX,esam.ir
+DOMAIN-SUFFIX,janebi.com
+DOMAIN-SUFFIX,janebi.ir
+DOMAIN-SUFFIX,sheypoor.com
+DOMAIN-SUFFIX,torob.com
+DOMAIN-SUFFIX,zanbil.ir

@@ -1,15 +1,15 @@
 # NAME: category-number-verification-cn
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-24 10:59:16
+# UPDATED: 2026-12-25 10:52:49
 # TOTAL: 7
 # DOMAIN: 5
 # DOMAIN-SUFFIX: 1
 
-DOMAIN,id6.me
-DOMAIN,opencloud.wostore.cn
-DOMAIN,hs.wosms.cn
+DOMAIN-SUFFIX,cmpassport.com
 DOMAIN,enrichgw.10010.com
 DOMAIN,hap.10010.com
-DOMAIN-SUFFIX,cmpassport.com
+DOMAIN,hs.wosms.cn
+DOMAIN,id6.me
+DOMAIN,opencloud.wostore.cn
 DOMAIN-REGEX,^nis.+\.10010\.com$

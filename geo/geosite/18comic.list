@@ -1,7 +1,7 @@
 # NAME: 18comic
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-24 10:58:15
+# UPDATED: 2026-12-25 10:51:02
 # TOTAL: 52
 # DOMAIN-SUFFIX: 52
 
@@ -43,15 +43,15 @@ DOMAIN-SUFFIX,jmapiproxy2.cc
 DOMAIN-SUFFIX,jmapiproxy3.cc
 DOMAIN-SUFFIX,jmapiproxy4.cc
 DOMAIN-SUFFIX,jmapiproxyxxx.vip
+DOMAIN-SUFFIX,jmcomic-fb.vip
+DOMAIN-SUFFIX,jmcomic-zzz.one
+DOMAIN-SUFFIX,jmcomic-zzz.org
 DOMAIN-SUFFIX,jmcomic.group
 DOMAIN-SUFFIX,jmcomic.ltd
 DOMAIN-SUFFIX,jmcomic.me
 DOMAIN-SUFFIX,jmcomic.mobi
 DOMAIN-SUFFIX,jmcomic.moe
 DOMAIN-SUFFIX,jmcomic.rocks
-DOMAIN-SUFFIX,jmcomic-fb.vip
-DOMAIN-SUFFIX,jmcomic-zzz.one
-DOMAIN-SUFFIX,jmcomic-zzz.org
 DOMAIN-SUFFIX,jmcomic1.city
 DOMAIN-SUFFIX,jmcomic1.me
 DOMAIN-SUFFIX,jmcomic1.mobi

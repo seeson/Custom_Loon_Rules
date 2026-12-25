@@ -1,32 +1,23 @@
 # NAME: airchina
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-24 10:58:23
+# UPDATED: 2026-12-25 10:51:15
 # TOTAL: 40
 # DOMAIN-SUFFIX: 40
 
-DOMAIN-SUFFIX,airchina.cn
-DOMAIN-SUFFIX,airchina.com
-DOMAIN-SUFFIX,airchinacargo.com
-DOMAIN-SUFFIX,airchinagroup.com
-DOMAIN-SUFFIX,airchinalimited.cn
-DOMAIN-SUFFIX,airchinalimited.com
-DOMAIN-SUFFIX,fly-airchina.com
-DOMAIN-SUFFIX,phoenixmiles.cn
-DOMAIN-SUFFIX,phoenixmiles.com
-DOMAIN-SUFFIX,airchina.com.cn
-DOMAIN-SUFFIX,airchinalimited.com.cn
-DOMAIN-SUFFIX,phoenixmiles.com.cn
 DOMAIN-SUFFIX,airchina.ae
 DOMAIN-SUFFIX,airchina.at
 DOMAIN-SUFFIX,airchina.ca
 DOMAIN-SUFFIX,airchina.ch
+DOMAIN-SUFFIX,airchina.cn
 DOMAIN-SUFFIX,airchina.co.id
 DOMAIN-SUFFIX,airchina.co.in
 DOMAIN-SUFFIX,airchina.co.th
 DOMAIN-SUFFIX,airchina.co.uk
+DOMAIN-SUFFIX,airchina.com
 DOMAIN-SUFFIX,airchina.com.au
 DOMAIN-SUFFIX,airchina.com.br
+DOMAIN-SUFFIX,airchina.com.cn
 DOMAIN-SUFFIX,airchina.com.my
 DOMAIN-SUFFIX,airchina.com.ph
 DOMAIN-SUFFIX,airchina.com.tw
@@ -45,3 +36,12 @@ DOMAIN-SUFFIX,airchina.se
 DOMAIN-SUFFIX,airchina.sg
 DOMAIN-SUFFIX,airchina.us
 DOMAIN-SUFFIX,airchina.vn
+DOMAIN-SUFFIX,airchinacargo.com
+DOMAIN-SUFFIX,airchinagroup.com
+DOMAIN-SUFFIX,airchinalimited.cn
+DOMAIN-SUFFIX,airchinalimited.com
+DOMAIN-SUFFIX,airchinalimited.com.cn
+DOMAIN-SUFFIX,fly-airchina.com
+DOMAIN-SUFFIX,phoenixmiles.cn
+DOMAIN-SUFFIX,phoenixmiles.com
+DOMAIN-SUFFIX,phoenixmiles.com.cn

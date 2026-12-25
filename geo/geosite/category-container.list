@@ -1,7 +1,7 @@
 # NAME: category-container
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-24 10:59:02
+# UPDATED: 2026-12-25 10:52:23
 # TOTAL: 10
 # DOMAIN-SUFFIX: 9
 
@@ -10,8 +10,8 @@ DOMAIN-SUFFIX,docker.io
 DOMAIN-SUFFIX,ecr.aws
 DOMAIN-SUFFIX,gcr.io
 DOMAIN-SUFFIX,ghcr.io
-DOMAIN-SUFFIX,quay.io
 DOMAIN-SUFFIX,mcr.microsoft.com
+DOMAIN-SUFFIX,quay.io
 DOMAIN-SUFFIX,registry.gitlab.com
 DOMAIN-SUFFIX,registry.k8s.io
 DOMAIN-REGEX,.+\.dkr\.ecr\.[^\.]+\.amazonaws\.com$

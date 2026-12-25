@@ -1,7 +1,7 @@
 # NAME: baishancloud
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-24 10:58:39
+# UPDATED: 2026-12-25 10:51:43
 # TOTAL: 9
 # DOMAIN-SUFFIX: 9
 
@@ -10,7 +10,7 @@ DOMAIN-SUFFIX,baishancdnx.cn
 DOMAIN-SUFFIX,baishancloud.com
 DOMAIN-SUFFIX,bsclink.cn
 DOMAIN-SUFFIX,qingcdn.com
+DOMAIN-SUFFIX,saxyit.com
 DOMAIN-SUFFIX,trpcdn.com
 DOMAIN-SUFFIX,trpcdn.net
 DOMAIN-SUFFIX,yundun.com
-DOMAIN-SUFFIX,saxyit.com

@@ -1,39 +1,23 @@
 # NAME: category-browser-!cn
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-24 10:58:58
+# UPDATED: 2026-12-25 10:52:18
 # TOTAL: 37
 # DOMAIN: 2
 # DOMAIN-SUFFIX: 35
 
-DOMAIN,mozilla-ohttp.fastly-edge.com
-DOMAIN,mozilla.map.fastly.net
-DOMAIN-SUFFIX,chrome
-DOMAIN-SUFFIX,opera.com
-DOMAIN-SUFFIX,pulsebrowser.app
 DOMAIN-SUFFIX,basilisk-browser.org
 DOMAIN-SUFFIX,brave.com
 DOMAIN-SUFFIX,bromite.org
-DOMAIN-SUFFIX,librewolf.net
+DOMAIN-SUFFIX,browser.kagi.com
+DOMAIN-SUFFIX,ceno.app
+DOMAIN-SUFFIX,censorship.no
+DOMAIN-SUFFIX,chrome
+DOMAIN-SUFFIX,chrome.com
+DOMAIN-SUFFIX,chromium.org
 DOMAIN-SUFFIX,cromite.org
 DOMAIN-SUFFIX,decentr.net
 DOMAIN-SUFFIX,dothq.org
-DOMAIN-SUFFIX,floorp.app
-DOMAIN-SUFFIX,qutebrowser.org
-DOMAIN-SUFFIX,kiwibrowser.com
-DOMAIN-SUFFIX,kmeleonbrowser.org
-DOMAIN-SUFFIX,minbrowser.org
-DOMAIN-SUFFIX,netsurf-browser.org
-DOMAIN-SUFFIX,chrome.com
-DOMAIN-SUFFIX,chromium.org
-DOMAIN-SUFFIX,palemoon.org
-DOMAIN-SUFFIX,iridiumbrowser.de
-DOMAIN-SUFFIX,vivaldi.com
-DOMAIN-SUFFIX,waterfox.net
-DOMAIN-SUFFIX,zen-browser.app
-DOMAIN-SUFFIX,torproject.org
-DOMAIN-SUFFIX,ceno.app
-DOMAIN-SUFFIX,censorship.no
 DOMAIN-SUFFIX,epicbrowser.com
 DOMAIN-SUFFIX,extendfirefox.com
 DOMAIN-SUFFIX,firefox-portal-detection.com
@@ -41,5 +25,21 @@ DOMAIN-SUFFIX,firefox.com
 DOMAIN-SUFFIX,firefox.hu
 DOMAIN-SUFFIX,firefoxtweetmachine.com
 DOMAIN-SUFFIX,firefoxusercontent.com
+DOMAIN-SUFFIX,floorp.app
+DOMAIN-SUFFIX,iridiumbrowser.de
+DOMAIN-SUFFIX,kiwibrowser.com
+DOMAIN-SUFFIX,kmeleonbrowser.org
 DOMAIN-SUFFIX,librewolf.dev
-DOMAIN-SUFFIX,browser.kagi.com
+DOMAIN-SUFFIX,librewolf.net
+DOMAIN-SUFFIX,minbrowser.org
+DOMAIN-SUFFIX,netsurf-browser.org
+DOMAIN-SUFFIX,opera.com
+DOMAIN-SUFFIX,palemoon.org
+DOMAIN-SUFFIX,pulsebrowser.app
+DOMAIN-SUFFIX,qutebrowser.org
+DOMAIN-SUFFIX,torproject.org
+DOMAIN-SUFFIX,vivaldi.com
+DOMAIN-SUFFIX,waterfox.net
+DOMAIN-SUFFIX,zen-browser.app
+DOMAIN,mozilla-ohttp.fastly-edge.com
+DOMAIN,mozilla.map.fastly.net
