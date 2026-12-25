@@ -1,10 +1,10 @@
 # NAME: google
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-25 07:49:56
+# UPDATED: 2026-12-26 07:36:55
 # DOMAIN: 125
-# DOMAIN-SUFFIX: 843
-# TOTAL: 968
+# DOMAIN-SUFFIX: 844
+# TOTAL: 969
 
 DOMAIN,2mdn-cn.net
 DOMAIN,2mdn.net
@@ -154,6 +154,7 @@ DOMAIN-SUFFIX,advertiserscommunity.com
 DOMAIN-SUFFIX,adwords-community.com
 DOMAIN-SUFFIX,adwords.com
 DOMAIN-SUFFIX,adwordsexpress.com
+DOMAIN-SUFFIX,ai.dev
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,analytics-alv.google.com
 DOMAIN-SUFFIX,android
