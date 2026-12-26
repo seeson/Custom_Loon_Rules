@@ -1,0 +1,10 @@
+# NAME: category-captcha@cn
+# AUTHOR: SeesoN
+# REPO: https://github.com/seeson/Custom_Loon_Rules
+# UPDATED: 2026-12-26 10:43:19
+# TOTAL: 3
+# DOMAIN-SUFFIX: 3
+
+DOMAIN-SUFFIX,challenges.cloudflare-cn.com
+DOMAIN-SUFFIX,recaptcha-cn.net
+DOMAIN-SUFFIX,recaptcha.net
