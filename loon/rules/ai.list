@@ -2,9 +2,9 @@
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
 # UPDATED: 2025-09-16 04:24:21 CST
-# DOMAIN: 44
-# DOMAIN-SUFFIX: 199
-# TOTAL: 243
+# DOMAIN: 45
+# DOMAIN-SUFFIX: 200
+# TOTAL: 245
 
 DOMAIN,aicode.clients.google.com
 DOMAIN,aicode.clients6.google.com
@@ -48,6 +48,7 @@ DOMAIN,production-copilot-host-westus.webpubsub.azure.com
 DOMAIN,production-openaicom-storage.azureedge.net
 DOMAIN,robinfrontend-pa.googleapis.com
 DOMAIN,servd-anthropic-website.b-cdn.net
+DOMAIN,stitch.googleapis.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
 DOMAIN-SUFFIX,agentclientprotocol.com
@@ -227,6 +228,7 @@ DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,sider.ai
 DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,spicywriter.com
+DOMAIN-SUFFIX,stitch.google.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
 DOMAIN-SUFFIX,suno.ai
 DOMAIN-SUFFIX,suno.com
