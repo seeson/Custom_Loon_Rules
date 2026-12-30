@@ -1,10 +1,10 @@
 # NAME: category-ads-and-telemetry@ads
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-27 10:08:04
-# TOTAL: 746
-# DOMAIN: 160
-# DOMAIN-SUFFIX: 585
+# UPDATED: 2026-12-30 11:10:03
+# TOTAL: 754
+# DOMAIN: 162
+# DOMAIN-SUFFIX: 591
 
 DOMAIN-SUFFIX,2mdn-cn.net
 DOMAIN-SUFFIX,2mdn.net
@@ -75,8 +75,10 @@ DOMAIN-SUFFIX,adpm.app.qq.com
 DOMAIN-SUFFIX,ads-api-o.api.leiniao.com
 DOMAIN-SUFFIX,ads-api-t.my7v.com
 DOMAIN-SUFFIX,ads-api.duolingo.com
+DOMAIN-SUFFIX,ads-api.tiktok.com
 DOMAIN-SUFFIX,ads-o.res.leiniao.com
 DOMAIN-SUFFIX,ads-pixiv.net
+DOMAIN-SUFFIX,ads-sg.tiktok.com
 DOMAIN-SUFFIX,ads-twitter.com
 DOMAIN-SUFFIX,ads-union.jd.com
 DOMAIN-SUFFIX,ads-uo.api.leiniao.com
@@ -87,6 +89,7 @@ DOMAIN-SUFFIX,ads.sber.ru
 DOMAIN-SUFFIX,ads.service.kugou.com
 DOMAIN-SUFFIX,ads.sina.com
 DOMAIN-SUFFIX,ads.sohu.com
+DOMAIN-SUFFIX,ads.tiktok.com
 DOMAIN-SUFFIX,ads.uc.cn
 DOMAIN-SUFFIX,ads.union.jd.com
 DOMAIN-SUFFIX,ads.unitychina.cn
@@ -156,7 +159,6 @@ DOMAIN-SUFFIX,analytics-alv.google.com
 DOMAIN-SUFFIX,analytics.163.com
 DOMAIN-SUFFIX,analytics.cloud.unity3d.com
 DOMAIN-SUFFIX,analytics.facebook.com
-DOMAIN-SUFFIX,analytics.tiktok.com
 DOMAIN-SUFFIX,analytics.vk.com
 DOMAIN-SUFFIX,analytics.vpc.duolingo.com
 DOMAIN-SUFFIX,api-adservices.apple.com
@@ -500,6 +502,10 @@ DOMAIN-SUFFIX,sbeacon.sina.com.cn
 DOMAIN-SUFFIX,sbermarketing.ru
 DOMAIN-SUFFIX,sclick.baidu.com
 DOMAIN-SUFFIX,sdkclick.mobile.sina.cn
+DOMAIN-SUFFIX,segment.com
+DOMAIN-SUFFIX,segment.io
+DOMAIN-SUFFIX,segmenthub.com
+DOMAIN-SUFFIX,segmentify.com
 DOMAIN-SUFFIX,sentry.d.mi.com
 DOMAIN-SUFFIX,sentry.d.xiaomi.net
 DOMAIN-SUFFIX,sentry.music.163.com
@@ -601,6 +607,7 @@ DOMAIN,adblogger.vk.com
 DOMAIN,adblogger.vk.ru
 DOMAIN,adeventtracker.spotify.com
 DOMAIN,adfstat.yandex.ru
+DOMAIN,ads-api.twitter.com
 DOMAIN,ads-gate.wildberries.ru
 DOMAIN,ads-img.mozilla.org
 DOMAIN,ads-integration.rustore.ru
@@ -692,6 +699,7 @@ DOMAIN,metrika.kontur.ru
 DOMAIN,new-adv.ozon.ru
 DOMAIN,o207216.ingest.sentry.io
 DOMAIN,o207216.ingest.us.sentry.io
+DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,o4504926511693824.ingest.sentry.io

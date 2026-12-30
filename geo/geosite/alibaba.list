@@ -1,10 +1,10 @@
 # NAME: alibaba
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-27 10:07:30
-# TOTAL: 467
+# UPDATED: 2026-12-30 11:09:36
+# TOTAL: 469
 # DOMAIN: 4
-# DOMAIN-SUFFIX: 463
+# DOMAIN-SUFFIX: 465
 
 DOMAIN-SUFFIX,11222.cn
 DOMAIN-SUFFIX,1688.com
@@ -181,6 +181,7 @@ DOMAIN-SUFFIX,cdngslb.com
 DOMAIN-SUFFIX,cheng.xin
 DOMAIN-SUFFIX,cloudeagle.cn
 DOMAIN-SUFFIX,cn-beijing.aliyuncs.com
+DOMAIN-SUFFIX,cn-beijing.maas.aliyuncs.com
 DOMAIN-SUFFIX,cn-chengdu.aliyuncs.com
 DOMAIN-SUFFIX,cn-guangzhou.aliyuncs.com
 DOMAIN-SUFFIX,cn-hangzhou.aliyuncs.com
@@ -192,6 +193,7 @@ DOMAIN-SUFFIX,cnzz.com
 DOMAIN-SUFFIX,cueme.cn
 DOMAIN-SUFFIX,damai.cn
 DOMAIN-SUFFIX,danniao.com
+DOMAIN-SUFFIX,dashscope.aliyuncs.com
 DOMAIN-SUFFIX,dayu.com
 DOMAIN-SUFFIX,ddurl.to
 DOMAIN-SUFFIX,dfkhgj.com

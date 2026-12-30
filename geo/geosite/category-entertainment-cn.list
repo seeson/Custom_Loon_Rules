@@ -1,10 +1,10 @@
 # NAME: category-entertainment-cn
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-27 10:08:16
-# TOTAL: 969
+# UPDATED: 2026-12-30 11:10:14
+# TOTAL: 980
 # DOMAIN: 23
-# DOMAIN-SUFFIX: 945
+# DOMAIN-SUFFIX: 956
 
 DOMAIN-SUFFIX,11222.cn
 DOMAIN-SUFFIX,123u.com
@@ -126,6 +126,12 @@ DOMAIN-SUFFIX,ali213.net
 DOMAIN-SUFFIX,aligames.com
 DOMAIN-SUFFIX,aliwx.com.cn
 DOMAIN-SUFFIX,aliwx.net
+DOMAIN-SUFFIX,allsaints.group
+DOMAIN-SUFFIX,allsaints.site
+DOMAIN-SUFFIX,allsaints.tv
+DOMAIN-SUFFIX,allsaintsapp.cn
+DOMAIN-SUFFIX,allsaintsm.com
+DOMAIN-SUFFIX,allsaintsmusic.com
 DOMAIN-SUFFIX,amemv.cn
 DOMAIN-SUFFIX,amemv.com
 DOMAIN-SUFFIX,amemv.net
@@ -141,6 +147,11 @@ DOMAIN-SUFFIX,arcaea.cn
 DOMAIN-SUFFIX,ark.letv.com
 DOMAIN-SUFFIX,arknights.com
 DOMAIN-SUFFIX,arknights.com.cn
+DOMAIN-SUFFIX,asofme.cn
+DOMAIN-SUFFIX,asofme.com
+DOMAIN-SUFFIX,asofone.cn
+DOMAIN-SUFFIX,asofone.com
+DOMAIN-SUFFIX,asofone.xyz
 DOMAIN-SUFFIX,astral-vector.com
 DOMAIN-SUFFIX,atianqi.com
 DOMAIN-SUFFIX,atm.youku.com

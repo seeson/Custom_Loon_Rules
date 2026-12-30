@@ -1,10 +1,10 @@
 # NAME: category-games
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-27 10:08:21
-# TOTAL: 1220
+# UPDATED: 2026-12-30 11:10:18
+# TOTAL: 1221
 # DOMAIN: 98
-# DOMAIN-SUFFIX: 1118
+# DOMAIN-SUFFIX: 1119
 
 DOMAIN-SUFFIX,100classicbooks.com
 DOMAIN-SUFFIX,123u.com
@@ -862,6 +862,7 @@ DOMAIN-SUFFIX,starcraft.com
 DOMAIN-SUFFIX,starcraft2.com
 DOMAIN-SUFFIX,starfox.com
 DOMAIN-SUFFIX,stargazer-games.com
+DOMAIN-SUFFIX,starrails.com
 DOMAIN-SUFFIX,starwarsbattlefront.com
 DOMAIN-SUFFIX,starwarsbattlefront2.com
 DOMAIN-SUFFIX,starwarsfallenorder.com

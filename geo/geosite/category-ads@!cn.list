@@ -1,10 +1,12 @@
 # NAME: category-ads@!cn
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-27 10:08:05
-# TOTAL: 3
-# DOMAIN-SUFFIX: 3
+# UPDATED: 2026-12-30 11:10:04
+# TOTAL: 5
+# DOMAIN-SUFFIX: 5
 
-DOMAIN-SUFFIX,analytics.tiktok.com
+DOMAIN-SUFFIX,ads-api.tiktok.com
+DOMAIN-SUFFIX,ads-sg.tiktok.com
+DOMAIN-SUFFIX,ads.tiktok.com
 DOMAIN-SUFFIX,dt.dbankcloud.ru
 DOMAIN-SUFFIX,htrace.wetvinfo.com

@@ -1,10 +1,10 @@
 # NAME: category-ru@telemetry
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-27 10:08:29
-# TOTAL: 50
+# UPDATED: 2026-12-30 11:10:26
+# TOTAL: 52
 # DOMAIN: 33
-# DOMAIN-SUFFIX: 17
+# DOMAIN-SUFFIX: 19
 
 DOMAIN-SUFFIX,appmetrica.yandex.com
 DOMAIN-SUFFIX,appmetrica.yandex.net
@@ -19,8 +19,10 @@ DOMAIN-SUFFIX,metrics.viqeo.tv
 DOMAIN-SUFFIX,metrika.yandex.com
 DOMAIN-SUFFIX,metrika.yandex.net
 DOMAIN-SUFFIX,metrika.yandex.ru
+DOMAIN-SUFFIX,tns-counter.ru
 DOMAIN-SUFFIX,webvisor.com
 DOMAIN-SUFFIX,webvisor.org
+DOMAIN-SUFFIX,yadro.ru
 DOMAIN-SUFFIX,yandex-metrica.ru
 DOMAIN-SUFFIX,yandexmetrica.com
 DOMAIN,analytics-stage.wildberries.ru

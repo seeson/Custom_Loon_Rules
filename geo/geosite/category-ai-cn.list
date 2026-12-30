@@ -1,10 +1,10 @@
 # NAME: category-ai-cn
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-27 10:08:06
-# TOTAL: 140
+# UPDATED: 2026-12-30 11:10:05
+# TOTAL: 147
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 138
+# DOMAIN-SUFFIX: 145
 
 DOMAIN-SUFFIX,ai-indeed.com
 DOMAIN-SUFFIX,aispeech.com
@@ -19,6 +19,7 @@ DOMAIN-SUFFIX,bigmodel.cn
 DOMAIN-SUFFIX,building.fun
 DOMAIN-SUFFIX,butterfly-static.cn
 DOMAIN-SUFFIX,butterflyai.cn
+DOMAIN-SUFFIX,chat.baidu.com
 DOMAIN-SUFFIX,chatglm.cn
 DOMAIN-SUFFIX,chatterfly.cn
 DOMAIN-SUFFIX,chatterfly.tencent.com
@@ -47,6 +48,7 @@ DOMAIN-SUFFIX,deepseeksvc.com
 DOMAIN-SUFFIX,diandianlife.top
 DOMAIN-SUFFIX,doubao-dev.com
 DOMAIN-SUFFIX,doubao.com
+DOMAIN-SUFFIX,doubao.link
 DOMAIN-SUFFIX,doubaoapps.com
 DOMAIN-SUFFIX,doubaocdn.com
 DOMAIN-SUFFIX,doudou.com
@@ -89,7 +91,9 @@ DOMAIN-SUFFIX,miaoda.cn
 DOMAIN-SUFFIX,miaoyanai.com
 DOMAIN-SUFFIX,mimo.mi.com
 DOMAIN-SUFFIX,mimo.xiaomi.com
+DOMAIN-SUFFIX,minimax.cn
 DOMAIN-SUFFIX,minimaxi.com
+DOMAIN-SUFFIX,modelscope.cn
 DOMAIN-SUFFIX,moonshot.cn
 DOMAIN-SUFFIX,myparallelstory.com
 DOMAIN-SUFFIX,n.cn
@@ -103,6 +107,7 @@ DOMAIN-SUFFIX,pixeldance.com
 DOMAIN-SUFFIX,qianwen.aliyun.com
 DOMAIN-SUFFIX,qianwen.com
 DOMAIN-SUFFIX,qianwenai.com
+DOMAIN-SUFFIX,qianwenaiapi.com
 DOMAIN-SUFFIX,rwkv.cn
 DOMAIN-SUFFIX,rwkv.com
 DOMAIN-SUFFIX,safeskill.cn
@@ -113,6 +118,7 @@ DOMAIN-SUFFIX,sensefoundry.cn
 DOMAIN-SUFFIX,sensenova.cn
 DOMAIN-SUFFIX,sensetime.com
 DOMAIN-SUFFIX,shunjing.xin
+DOMAIN-SUFFIX,siliconflow.cn
 DOMAIN-SUFFIX,skillhub.cn
 DOMAIN-SUFFIX,sleeplesshorizon.cn
 DOMAIN-SUFFIX,stepfun.com
@@ -135,6 +141,7 @@ DOMAIN-SUFFIX,xiaomimimo.com
 DOMAIN-SUFFIX,xiezuocat.com
 DOMAIN-SUFFIX,xinghuo.xfyun.cn
 DOMAIN-SUFFIX,xingyeai.com
+DOMAIN-SUFFIX,yiyan.baidu.com
 DOMAIN-SUFFIX,yoma.cn
 DOMAIN-SUFFIX,yuanbao.tencent.com
 DOMAIN-SUFFIX,yuanqi.tencent.com

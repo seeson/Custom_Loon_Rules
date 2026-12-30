@@ -1,8 +1,9 @@
 # NAME: category-social-media-!cn@telemetry
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-27 10:08:31
-# TOTAL: 1
-# DOMAIN: 1
+# UPDATED: 2026-12-30 11:10:27
+# TOTAL: 2
+# DOMAIN: 2
 
+DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN,stats.vk-portal.net

@@ -1,9 +1,9 @@
 # NAME: apple@cn
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-27 10:07:40
-# TOTAL: 304
-# DOMAIN: 242
+# UPDATED: 2026-12-30 11:09:44
+# TOTAL: 305
+# DOMAIN: 243
 # DOMAIN-SUFFIX: 62
 
 DOMAIN-SUFFIX,apple-appstore.cn
@@ -142,6 +142,7 @@ DOMAIN,cstat.apple.com
 DOMAIN,cstat.cdn-apple.com
 DOMAIN,dd-cdn.origin-apple.com.akadns.net
 DOMAIN,dejavu.apple.com
+DOMAIN,device-config.pcms.apple.com
 DOMAIN,devimages-cdn.apple.com
 DOMAIN,devstreaming-cdn.apple.com
 DOMAIN,discussionschinese.apple.com

@@ -1,10 +1,10 @@
 # NAME: category-finance
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-27 10:08:17
-# TOTAL: 1275
+# UPDATED: 2026-12-30 11:10:15
+# TOTAL: 1276
 # DOMAIN: 4
-# DOMAIN-SUFFIX: 1271
+# DOMAIN-SUFFIX: 1272
 
 DOMAIN-SUFFIX,114bank.co.jp
 DOMAIN-SUFFIX,2w.ru
@@ -1227,6 +1227,7 @@ DOMAIN-SUFFIX,visasoutheasteurope.com
 DOMAIN-SUFFIX,visb.org
 DOMAIN-SUFFIX,vlb100.ru
 DOMAIN-SUFFIX,vlbb.ru
+DOMAIN-SUFFIX,vneshtbank.ru
 DOMAIN-SUFFIX,vtb-direct.com
 DOMAIN-SUFFIX,vtb-grants.fut.ru
 DOMAIN-SUFFIX,vtb.com

@@ -1,10 +1,10 @@
 # NAME: category-dev
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-27 10:08:13
-# TOTAL: 736
-# DOMAIN: 92
-# DOMAIN-SUFFIX: 643
+# UPDATED: 2026-12-30 11:10:11
+# TOTAL: 720
+# DOMAIN: 74
+# DOMAIN-SUFFIX: 644
 
 DOMAIN-SUFFIX,01.org
 DOMAIN-SUFFIX,accountkit.com
@@ -41,6 +41,7 @@ DOMAIN-SUFFIX,artixlinux.org
 DOMAIN-SUFFIX,askubuntu.com
 DOMAIN-SUFFIX,atom.io
 DOMAIN-SUFFIX,atscaleconference.com
+DOMAIN-SUFFIX,azurecr.cn
 DOMAIN-SUFFIX,azurecr.io
 DOMAIN-SUFFIX,badgen.net
 DOMAIN-SUFFIX,bintray.com
@@ -709,30 +710,12 @@ DOMAIN,p-events-delivery.akamaized.net
 DOMAIN,packages.microsoft.com
 DOMAIN,poshtestgallery.cloudapp.net
 DOMAIN,production-copilot-host-westus.webpubsub.azure.com
-DOMAIN,productionresultssa0.blob.core.windows.net
-DOMAIN,productionresultssa1.blob.core.windows.net
-DOMAIN,productionresultssa10.blob.core.windows.net
-DOMAIN,productionresultssa11.blob.core.windows.net
-DOMAIN,productionresultssa12.blob.core.windows.net
-DOMAIN,productionresultssa13.blob.core.windows.net
-DOMAIN,productionresultssa14.blob.core.windows.net
-DOMAIN,productionresultssa15.blob.core.windows.net
-DOMAIN,productionresultssa16.blob.core.windows.net
-DOMAIN,productionresultssa17.blob.core.windows.net
-DOMAIN,productionresultssa18.blob.core.windows.net
-DOMAIN,productionresultssa19.blob.core.windows.net
-DOMAIN,productionresultssa2.blob.core.windows.net
-DOMAIN,productionresultssa3.blob.core.windows.net
-DOMAIN,productionresultssa4.blob.core.windows.net
-DOMAIN,productionresultssa5.blob.core.windows.net
-DOMAIN,productionresultssa6.blob.core.windows.net
-DOMAIN,productionresultssa7.blob.core.windows.net
-DOMAIN,productionresultssa8.blob.core.windows.net
-DOMAIN,productionresultssa9.blob.core.windows.net
 DOMAIN,psg-int-centralus.cloudapp.net
 DOMAIN,psg-int-eastus.cloudapp.net
 DOMAIN,rink.hockeyapp.net
 DOMAIN,rt.services.visualstudio.com
+DOMAIN,stats.wordpress.com
+DOMAIN,stats.wp.com
 DOMAIN,sundry-star-net-geo.trafficmanager.net
 DOMAIN,update.crashlytics.com
 DOMAIN,vscode-sync-insiders.trafficmanager.net
@@ -742,3 +725,4 @@ DOMAIN,vscode.download.prss.microsoft.com
 DOMAIN,vscode.search.windows.net
 DOMAIN,vsmarketplacebadge.apphb.com
 DOMAIN-REGEX,.+\.dkr\.ecr\.[^\.]+\.amazonaws\.com$
+DOMAIN-REGEX,^productionresultssa\d+\.blob\.core\.windows\.net$

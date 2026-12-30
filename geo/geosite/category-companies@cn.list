@@ -1,9 +1,9 @@
 # NAME: category-companies@cn
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-27 10:08:11
-# TOTAL: 849
-# DOMAIN: 512
+# UPDATED: 2026-12-30 11:10:09
+# TOTAL: 850
+# DOMAIN: 513
 # DOMAIN-SUFFIX: 333
 
 DOMAIN-SUFFIX,21vbc.com
@@ -470,6 +470,7 @@ DOMAIN,dc1.ksn.kaspersky-labs.com
 DOMAIN,dd-cdn.origin-apple.com.akadns.net
 DOMAIN,dejavu.apple.com
 DOMAIN,developer.microsoft.com
+DOMAIN,device-config.pcms.apple.com
 DOMAIN,devimages-cdn.apple.com
 DOMAIN,devstreaming-cdn.apple.com
 DOMAIN,dg-meta.video.google.com

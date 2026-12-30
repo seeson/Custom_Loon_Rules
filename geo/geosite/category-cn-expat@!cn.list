@@ -1,11 +1,14 @@
 # NAME: category-cn-expat@!cn
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-27 10:08:10
-# TOTAL: 386
+# UPDATED: 2026-12-30 11:10:08
+# TOTAL: 392
 # DOMAIN: 9
-# DOMAIN-SUFFIX: 377
+# DOMAIN-SUFFIX: 383
 
+DOMAIN-SUFFIX,ads-api.tiktok.com
+DOMAIN-SUFFIX,ads-sg.tiktok.com
+DOMAIN-SUFFIX,ads.tiktok.com
 DOMAIN-SUFFIX,ae-ad-1.myhuaweicloud.com
 DOMAIN-SUFFIX,ae-rus.net
 DOMAIN-SUFFIX,aedns.ru
@@ -62,6 +65,7 @@ DOMAIN-SUFFIX,aliexpress.ru
 DOMAIN-SUFFIX,alihealth.hk
 DOMAIN-SUFFIX,alipay.hk
 DOMAIN-SUFFIX,alipaymo.com
+DOMAIN-SUFFIX,analytics-sg.tiktok.com
 DOMAIN-SUFFIX,analytics.tiktok.com
 DOMAIN-SUFFIX,anker-in.com
 DOMAIN-SUFFIX,anker.com
@@ -127,7 +131,9 @@ DOMAIN-SUFFIX,c.mi.com
 DOMAIN-SUFFIX,ca-east-201.myhuaweicloud.com
 DOMAIN-SUFFIX,ca.file.myqcloud.com
 DOMAIN-SUFFIX,capcut.com
+DOMAIN-SUFFIX,capcutapi.com
 DOMAIN-SUFFIX,capcutcdn-us.com
+DOMAIN-SUFFIX,capcutstatic.com
 DOMAIN-SUFFIX,ccbintl.com.hk
 DOMAIN-SUFFIX,ccbseoul.com
 DOMAIN-SUFFIX,chinatelecomglobal.com

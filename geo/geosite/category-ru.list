@@ -1,10 +1,10 @@
 # NAME: category-ru
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-27 10:08:29
-# TOTAL: 1179
+# UPDATED: 2026-12-30 11:10:25
+# TOTAL: 1183
 # DOMAIN: 223
-# DOMAIN-SUFFIX: 956
+# DOMAIN-SUFFIX: 960
 
 DOMAIN-SUFFIX,1440.space
 DOMAIN-SUFFIX,1917live.red
@@ -412,6 +412,7 @@ DOMAIN-SUFFIX,maritimebank.com
 DOMAIN-SUFFIX,mc.yandex.ru
 DOMAIN-SUFFIX,mcc250.pub.3gppnetwork.org
 DOMAIN-SUFFIX,mcs.st
+DOMAIN-SUFFIX,mediascope.net
 DOMAIN-SUFFIX,medrocket.me
 DOMAIN-SUFFIX,medsi.com
 DOMAIN-SUFFIX,medsi.pro
@@ -728,6 +729,7 @@ DOMAIN-SUFFIX,tinkoff.ai
 DOMAIN-SUFFIX,tinkoffmobile.com
 DOMAIN-SUFFIX,tips.tips
 DOMAIN-SUFFIX,tiwi.pro
+DOMAIN-SUFFIX,tns-counter.ru
 DOMAIN-SUFFIX,tochka-tech.com
 DOMAIN-SUFFIX,tochka.com
 DOMAIN-SUFFIX,tok.media
@@ -885,6 +887,8 @@ DOMAIN-SUFFIX,xn--p1acf
 DOMAIN-SUFFIX,xn--p1ai
 DOMAIN-SUFFIX,ya.cc
 DOMAIN-SUFFIX,yadi.sk
+DOMAIN-SUFFIX,yadro.com
+DOMAIN-SUFFIX,yadro.ru
 DOMAIN-SUFFIX,yads.tech
 DOMAIN-SUFFIX,yandex
 DOMAIN-SUFFIX,yandex-ad.cn
