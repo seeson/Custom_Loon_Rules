@@ -3,8 +3,8 @@
 # REPO: https://github.com/seeson/Custom_Loon_Rules
 # UPDATED: 2025-09-16 04:24:30 CST
 # DOMAIN: 198
-# DOMAIN-SUFFIX: 1098
-# TOTAL: 1296
+# DOMAIN-SUFFIX: 1100
+# TOTAL: 1298
 
 DOMAIN,abematv.akamaized.net
 DOMAIN,agb9r0ad.qllfkl.com
@@ -993,6 +993,8 @@ DOMAIN-SUFFIX,starwarsgalacticstarcruiser.com
 DOMAIN-SUFFIX,starwarskids.com
 DOMAIN-SUFFIX,streamingdisney.net
 DOMAIN-SUFFIX,subscene.com
+DOMAIN-SUFFIX,suno.ai
+DOMAIN-SUFFIX,suno.com
 DOMAIN-SUFFIX,syosetu.com
 DOMAIN-SUFFIX,teinon.net
 DOMAIN-SUFFIX,tgdaily.co.kr
