@@ -1,10 +1,10 @@
 # NAME: google
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-30 08:59:21
+# UPDATED: 2026-12-31 08:43:02
 # DOMAIN: 125
-# DOMAIN-SUFFIX: 858
-# TOTAL: 983
+# DOMAIN-SUFFIX: 859
+# TOTAL: 984
 
 DOMAIN,2mdn-cn.net
 DOMAIN,2mdn.net
@@ -383,6 +383,7 @@ DOMAIN-SUFFIX,google-analytics.com
 DOMAIN-SUFFIX,google-syndication.com
 DOMAIN-SUFFIX,google.ad
 DOMAIN-SUFFIX,google.ae
+DOMAIN-SUFFIX,google.ai
 DOMAIN-SUFFIX,google.al
 DOMAIN-SUFFIX,google.am
 DOMAIN-SUFFIX,google.as
