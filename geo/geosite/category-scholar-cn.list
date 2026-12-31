@@ -1,9 +1,9 @@
 # NAME: category-scholar-cn
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-30 11:10:26
-# TOTAL: 96
-# DOMAIN-SUFFIX: 96
+# UPDATED: 2026-12-31 11:16:33
+# TOTAL: 97
+# DOMAIN-SUFFIX: 97
 
 DOMAIN-SUFFIX,16q.cn
 DOMAIN-SUFFIX,51ccd.com
@@ -16,6 +16,7 @@ DOMAIN-SUFFIX,bjinfobank.com
 DOMAIN-SUFFIX,blyun.com
 DOMAIN-SUFFIX,cae.cn
 DOMAIN-SUFFIX,cas.cn
+DOMAIN-SUFFIX,cass.cn
 DOMAIN-SUFFIX,ccf.org.cn
 DOMAIN-SUFFIX,chaoxing.cc
 DOMAIN-SUFFIX,chaoxing.com

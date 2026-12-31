@@ -1,10 +1,10 @@
 # NAME: category-ai-!cn
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-30 11:10:04
-# TOTAL: 257
+# UPDATED: 2026-12-31 11:16:00
+# TOTAL: 258
 # DOMAIN: 55
-# DOMAIN-SUFFIX: 201
+# DOMAIN-SUFFIX: 202
 
 DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,ai.dev
@@ -203,6 +203,7 @@ DOMAIN-SUFFIX,v0.dev
 DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,windsurf.build
 DOMAIN-SUFFIX,windsurf.com
+DOMAIN-SUFFIX,workbuddy.ai
 DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,youmind.ai
 DOMAIN-SUFFIX,youmind.com

@@ -1,10 +1,10 @@
 # NAME: category-dev
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-30 11:10:11
-# TOTAL: 720
+# UPDATED: 2026-12-31 11:16:11
+# TOTAL: 721
 # DOMAIN: 74
-# DOMAIN-SUFFIX: 644
+# DOMAIN-SUFFIX: 645
 
 DOMAIN-SUFFIX,01.org
 DOMAIN-SUFFIX,accountkit.com
@@ -423,6 +423,7 @@ DOMAIN-SUFFIX,poshtestgallery.com
 DOMAIN-SUFFIX,postgresql.org
 DOMAIN-SUFFIX,postman.com
 DOMAIN-SUFFIX,prd-lender.cdp.internal.unity3d.com
+DOMAIN-SUFFIX,protobuf.dev
 DOMAIN-SUFFIX,pub.dev
 DOMAIN-SUFFIX,putty.org
 DOMAIN-SUFFIX,pwabuilder.com

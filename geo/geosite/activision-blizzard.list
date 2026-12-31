@@ -1,10 +1,10 @@
 # NAME: activision-blizzard
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-30 11:09:31
-# TOTAL: 52
+# UPDATED: 2026-12-31 11:15:11
+# TOTAL: 53
 # DOMAIN: 9
-# DOMAIN-SUFFIX: 43
+# DOMAIN-SUFFIX: 44
 
 DOMAIN-SUFFIX,activision.com
 DOMAIN-SUFFIX,activisionblizzard.com
@@ -14,6 +14,7 @@ DOMAIN-SUFFIX,benefitsforeveryworld.com
 DOMAIN-SUFFIX,blizzard.com
 DOMAIN-SUFFIX,blizzardgearstore.com
 DOMAIN-SUFFIX,blz-contentstack.com
+DOMAIN-SUFFIX,blzstatic.com
 DOMAIN-SUFFIX,callofduty.com
 DOMAIN-SUFFIX,callofdutyendowment.com
 DOMAIN-SUFFIX,callofdutyendowment.org

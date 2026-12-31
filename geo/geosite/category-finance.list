@@ -1,10 +1,10 @@
 # NAME: category-finance
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-30 11:10:15
-# TOTAL: 1276
+# UPDATED: 2026-12-31 11:16:17
+# TOTAL: 1277
 # DOMAIN: 4
-# DOMAIN-SUFFIX: 1272
+# DOMAIN-SUFFIX: 1273
 
 DOMAIN-SUFFIX,114bank.co.jp
 DOMAIN-SUFFIX,2w.ru
@@ -1061,6 +1061,7 @@ DOMAIN-SUFFIX,travelexch.com
 DOMAIN-SUFFIX,travelexmoneycard.com
 DOMAIN-SUFFIX,tsbnk.ru
 DOMAIN-SUFFIX,tsukubabank.co.jp
+DOMAIN-SUFFIX,tt.ru
 DOMAIN-SUFFIX,tuncommercialbank.com
 DOMAIN-SUFFIX,uab.com.mm
 DOMAIN-SUFFIX,ubrr.ru

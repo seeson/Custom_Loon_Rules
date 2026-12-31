@@ -1,10 +1,10 @@
 # NAME: category-companies
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-30 11:10:09
-# TOTAL: 8273
+# UPDATED: 2026-12-31 11:16:08
+# TOTAL: 8275
 # DOMAIN: 641
-# DOMAIN-SUFFIX: 7625
+# DOMAIN-SUFFIX: 7627
 
 DOMAIN-SUFFIX,01.org
 DOMAIN-SUFFIX,0emm.com
@@ -218,6 +218,7 @@ DOMAIN-SUFFIX,ads.yandex.ru
 DOMAIN-SUFFIX,ads.yandex
 DOMAIN-SUFFIX,ads.youtube.com
 DOMAIN-SUFFIX,adsadvisor.io
+DOMAIN-SUFFIX,adsbygoogle.com
 DOMAIN-SUFFIX,adsense.com
 DOMAIN-SUFFIX,adsensecustomsearchads.com
 DOMAIN-SUFFIX,adsenseformobileapps.com
@@ -3593,6 +3594,7 @@ DOMAIN-SUFFIX,googleearth.com
 DOMAIN-SUFFIX,googlefiber.com
 DOMAIN-SUFFIX,googlefiber.net
 DOMAIN-SUFFIX,googlefinland.com
+DOMAIN-SUFFIX,googlegroups.com
 DOMAIN-SUFFIX,googlemail.com
 DOMAIN-SUFFIX,googlemaps.com
 DOMAIN-SUFFIX,googleoptimize-cn.com

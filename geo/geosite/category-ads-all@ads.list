@@ -1,10 +1,10 @@
 # NAME: category-ads-all@ads
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-30 11:10:03
-# TOTAL: 790
+# UPDATED: 2026-12-31 11:15:58
+# TOTAL: 791
 # DOMAIN: 162
-# DOMAIN-SUFFIX: 627
+# DOMAIN-SUFFIX: 628
 
 DOMAIN-SUFFIX,1rx.io
 DOMAIN-SUFFIX,2mdn-cn.net
@@ -109,6 +109,7 @@ DOMAIN-SUFFIX,ads.yandex.ru
 DOMAIN-SUFFIX,ads.yandex
 DOMAIN-SUFFIX,ads.youtube.com
 DOMAIN-SUFFIX,adsadvisor.io
+DOMAIN-SUFFIX,adsbygoogle.com
 DOMAIN-SUFFIX,adscdn.baidu.com
 DOMAIN-SUFFIX,adsclick.qq.com
 DOMAIN-SUFFIX,adse.wsa.ximalaya.com

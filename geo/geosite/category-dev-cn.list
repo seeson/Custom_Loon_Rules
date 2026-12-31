@@ -1,10 +1,10 @@
 # NAME: category-dev-cn
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-30 11:10:10
-# TOTAL: 149
+# UPDATED: 2026-12-31 11:16:10
+# TOTAL: 150
 # DOMAIN: 9
-# DOMAIN-SUFFIX: 140
+# DOMAIN-SUFFIX: 141
 
 DOMAIN-SUFFIX,51changxie.com
 DOMAIN-SUFFIX,51jianxie.cn
@@ -95,6 +95,7 @@ DOMAIN-SUFFIX,oend.net
 DOMAIN-SUFFIX,openkylin.top
 DOMAIN-SUFFIX,openmidas.com
 DOMAIN-SUFFIX,openvela.com
+DOMAIN-SUFFIX,oschina.cn
 DOMAIN-SUFFIX,oschina.net
 DOMAIN-SUFFIX,owsgo.com
 DOMAIN-SUFFIX,pgyer.com

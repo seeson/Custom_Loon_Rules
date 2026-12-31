@@ -1,10 +1,10 @@
 # NAME: category-entertainment
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-30 11:10:14
-# TOTAL: 2216
+# UPDATED: 2026-12-31 11:16:16
+# TOTAL: 2217
 # DOMAIN: 290
-# DOMAIN-SUFFIX: 1916
+# DOMAIN-SUFFIX: 1917
 
 DOMAIN-SUFFIX,100classicbooks.com
 DOMAIN-SUFFIX,112263.com
@@ -179,6 +179,7 @@ DOMAIN-SUFFIX,blubrry.com
 DOMAIN-SUFFIX,bluearchive-cn.com
 DOMAIN-SUFFIX,bluearchive.jp
 DOMAIN-SUFFIX,blz-contentstack.com
+DOMAIN-SUFFIX,blzstatic.com
 DOMAIN-SUFFIX,bnxz.net
 DOMAIN-SUFFIX,bohemia.net
 DOMAIN-SUFFIX,boombeach.com

@@ -1,10 +1,10 @@
 # NAME: category-bank-ru
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-30 11:10:06
-# TOTAL: 361
+# UPDATED: 2026-12-31 11:16:04
+# TOTAL: 362
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 360
+# DOMAIN-SUFFIX: 361
 
 DOMAIN-SUFFIX,2w.ru
 DOMAIN-SUFFIX,4c.ru
@@ -324,6 +324,7 @@ DOMAIN-SUFFIX,tpension.ru
 DOMAIN-SUFFIX,transstroybank.ru
 DOMAIN-SUFFIX,travel-tec.ru
 DOMAIN-SUFFIX,tsbnk.ru
+DOMAIN-SUFFIX,tt.ru
 DOMAIN-SUFFIX,ubrr.ru
 DOMAIN-SUFFIX,ubs.com
 DOMAIN-SUFFIX,umbank.ru
