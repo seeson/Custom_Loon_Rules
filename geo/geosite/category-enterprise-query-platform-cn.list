@@ -1,9 +1,9 @@
 # NAME: category-enterprise-query-platform-cn
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-31 11:16:15
-# TOTAL: 13
-# DOMAIN-SUFFIX: 13
+# UPDATED: 2027-01-01 11:25:45
+# TOTAL: 15
+# DOMAIN-SUFFIX: 15
 
 DOMAIN-SUFFIX,aiqicha.baidu.com
 DOMAIN-SUFFIX,aiqicha.cn
@@ -13,7 +13,9 @@ DOMAIN-SUFFIX,qcc.com
 DOMAIN-SUFFIX,qichacha.com
 DOMAIN-SUFFIX,qichamao.com
 DOMAIN-SUFFIX,qixin.com
+DOMAIN-SUFFIX,qizhidao.com
 DOMAIN-SUFFIX,qyyjt.cn
+DOMAIN-SUFFIX,shuidi.cn
 DOMAIN-SUFFIX,tianyancha.com
 DOMAIN-SUFFIX,x315.com
 DOMAIN-SUFFIX,xcc.cn

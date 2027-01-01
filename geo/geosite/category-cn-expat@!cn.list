@@ -1,10 +1,10 @@
 # NAME: category-cn-expat@!cn
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-31 11:16:07
-# TOTAL: 392
+# UPDATED: 2027-01-01 11:25:40
+# TOTAL: 393
 # DOMAIN: 9
-# DOMAIN-SUFFIX: 383
+# DOMAIN-SUFFIX: 384
 
 DOMAIN-SUFFIX,ads-api.tiktok.com
 DOMAIN-SUFFIX,ads-sg.tiktok.com
@@ -387,6 +387,7 @@ DOMAIN-SUFFIX,vivoglobal.com
 DOMAIN-SUFFIX,webnovel.com
 DOMAIN-SUFFIX,wetv.vip
 DOMAIN-SUFFIX,wetvinfo.com
+DOMAIN-SUFFIX,xiaomiauto.com
 DOMAIN-SUFFIX,youku.tv
 DOMAIN-SUFFIX,youkuplay.com
 DOMAIN,bytedance.map.fastly.net

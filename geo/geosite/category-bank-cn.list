@@ -1,9 +1,9 @@
 # NAME: category-bank-cn
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-31 11:16:03
-# TOTAL: 140
-# DOMAIN-SUFFIX: 140
+# UPDATED: 2027-01-01 11:25:37
+# TOTAL: 148
+# DOMAIN-SUFFIX: 148
 
 DOMAIN-SUFFIX,8008205555.cn
 DOMAIN-SUFFIX,8008205555.com
@@ -13,6 +13,8 @@ DOMAIN-SUFFIX,95516.net
 DOMAIN-SUFFIX,95588.com
 DOMAIN-SUFFIX,95588.com.cn
 DOMAIN-SUFFIX,abchina.com
+DOMAIN-SUFFIX,abchina.com.cn
+DOMAIN-SUFFIX,aibank.com
 DOMAIN-SUFFIX,bank-of-china.com
 DOMAIN-SUFFIX,bankcomm.cn
 DOMAIN-SUFFIX,bankcomm.com
@@ -70,6 +72,7 @@ DOMAIN-SUFFIX,cignacmbamc.com
 DOMAIN-SUFFIX,citibank.com.cn
 DOMAIN-SUFFIX,citic
 DOMAIN-SUFFIX,citic-prudential.com.cn
+DOMAIN-SUFFIX,citicaibank.cn
 DOMAIN-SUFFIX,citicbank.com
 DOMAIN-SUFFIX,citiccapital.com
 DOMAIN-SUFFIX,citiciam.com
@@ -91,6 +94,7 @@ DOMAIN-SUFFIX,cmf.biz
 DOMAIN-SUFFIX,cmf.ltd
 DOMAIN-SUFFIX,cmfchina.com
 DOMAIN-SUFFIX,cmfunds.cn
+DOMAIN-SUFFIX,crbank.com.cn
 DOMAIN-SUFFIX,csc108.com
 DOMAIN-SUFFIX,csxbank.com
 DOMAIN-SUFFIX,cup.com.cn
@@ -98,6 +102,7 @@ DOMAIN-SUFFIX,cup62.cn
 DOMAIN-SUFFIX,dccnet.com.cn
 DOMAIN-SUFFIX,ecitic.com
 DOMAIN-SUFFIX,fbank.com
+DOMAIN-SUFFIX,hsbank.com.cn
 DOMAIN-SUFFIX,hsbc.com.cn
 DOMAIN-SUFFIX,hsbcinsurance.com.cn
 DOMAIN-SUFFIX,hsbcqh.com.cn
@@ -114,10 +119,12 @@ DOMAIN-SUFFIX,icbcstandardbank.com
 DOMAIN-SUFFIX,icbcstandardresources.com
 DOMAIN-SUFFIX,icbcstandardsecurities.com
 DOMAIN-SUFFIX,joying.com
+DOMAIN-SUFFIX,jsbchina.cn
 DOMAIN-SUFFIX,kcbebank.com
 DOMAIN-SUFFIX,kshbank.cn
 DOMAIN-SUFFIX,ms-bank.cn
 DOMAIN-SUFFIX,mybank.cn
+DOMAIN-SUFFIX,nbcb.com.cn
 DOMAIN-SUFFIX,newupbank.com
 DOMAIN-SUFFIX,njcb.com.cn
 DOMAIN-SUFFIX,onebank.com.cn
@@ -125,6 +132,7 @@ DOMAIN-SUFFIX,psbc.com
 DOMAIN-SUFFIX,shrbank.com
 DOMAIN-SUFFIX,spdb.com.cn
 DOMAIN-SUFFIX,suningbank.com
+DOMAIN-SUFFIX,suzhoubank.com
 DOMAIN-SUFFIX,tctpwebankcdn.net
 DOMAIN-SUFFIX,test-cignacmb.com
 DOMAIN-SUFFIX,unionpay.com

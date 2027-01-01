@@ -1,10 +1,10 @@
 # NAME: category-entertainment-cn
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2026-12-31 11:16:15
-# TOTAL: 980
+# UPDATED: 2027-01-01 11:25:45
+# TOTAL: 983
 # DOMAIN: 23
-# DOMAIN-SUFFIX: 956
+# DOMAIN-SUFFIX: 959
 
 DOMAIN-SUFFIX,11222.cn
 DOMAIN-SUFFIX,123u.com
@@ -473,6 +473,7 @@ DOMAIN-SUFFIX,huoshanzhibo.net
 DOMAIN-SUFFIX,huya.com
 DOMAIN-SUFFIX,hycdn.cn
 DOMAIN-SUFFIX,hycdn.com
+DOMAIN-SUFFIX,hyhudong.com
 DOMAIN-SUFFIX,hypercachenode.com
 DOMAIN-SUFFIX,hypergryph.cn
 DOMAIN-SUFFIX,hypergryph.com
@@ -628,6 +629,7 @@ DOMAIN-SUFFIX,mamecn.com
 DOMAIN-SUFFIX,manben.com
 DOMAIN-SUFFIX,manbenapi.com
 DOMAIN-SUFFIX,manhuaren.com
+DOMAIN-SUFFIX,manjuu.com
 DOMAIN-SUFFIX,manmankan.com
 DOMAIN-SUFFIX,maoer.com
 DOMAIN-SUFFIX,maoercdn.com
@@ -950,6 +952,7 @@ DOMAIN-SUFFIX,yysls.cn
 DOMAIN-SUFFIX,yystatic.com
 DOMAIN-SUFFIX,yystv.cn
 DOMAIN-SUFFIX,yzyxgame.com
+DOMAIN-SUFFIX,zaimanhua.com
 DOMAIN-SUFFIX,zcjbgame.com
 DOMAIN-SUFFIX,zhanqi.tv
 DOMAIN-SUFFIX,zhibo8.cc
