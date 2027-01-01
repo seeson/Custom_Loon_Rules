@@ -2,9 +2,9 @@
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
 # UPDATED: 2025-09-16 04:24:30 CST
-# DOMAIN: 198
+# DOMAIN: 199
 # DOMAIN-SUFFIX: 1100
-# TOTAL: 1298
+# TOTAL: 1299
 
 DOMAIN,abematv.akamaized.net
 DOMAIN,agb9r0ad.qllfkl.com
@@ -34,6 +34,7 @@ DOMAIN,d1fijc56o1fzod.cloudfront.net
 DOMAIN,d1g1f25tn8m2e6.cloudfront.net
 DOMAIN,d1k2us671qcoau.cloudfront.net
 DOMAIN,d1m7jfoe9zdc1j.cloudfront.net
+DOMAIN,d1mgq2hv32qvw2.cloudfront.net
 DOMAIN,d1mhjrowxxagfy.cloudfront.net
 DOMAIN,d1ndex63qxojbr.cloudfront.net
 DOMAIN,d1nu566dreq9vj.cloudfront.net
