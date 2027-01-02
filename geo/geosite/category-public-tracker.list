@@ -1,10 +1,10 @@
 # NAME: category-public-tracker
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
-# UPDATED: 2027-01-01 11:25:57
-# TOTAL: 269
+# UPDATED: 2027-01-02 11:01:06
+# TOTAL: 270
 # DOMAIN: 197
-# DOMAIN-SUFFIX: 72
+# DOMAIN-SUFFIX: 73
 
 DOMAIN-SUFFIX,004430.xyz
 DOMAIN-SUFFIX,0123456789nonexistent.com
@@ -45,6 +45,7 @@ DOMAIN-SUFFIX,nnm-club.info
 DOMAIN-SUFFIX,nyaatracker.com
 DOMAIN-SUFFIX,ohys.net
 DOMAIN-SUFFIX,ololosh.space
+DOMAIN-SUFFIX,opentor.org
 DOMAIN-SUFFIX,opentracker.xyz
 DOMAIN-SUFFIX,opentrackr.org
 DOMAIN-SUFFIX,peckservers.com
