@@ -2,23 +2,23 @@
 # AUTHOR: SeesoN
 # REPO: https://github.com/seeson/Custom_Loon_Rules
 # UPDATED: 2025-09-16 04:24:35 CST
-# DOMAIN: 117
-# TOTAL: 117
+# DOMAIN: 120
+# TOTAL: 120
 
 DOMAIN,004430.xyz
 DOMAIN,1.tracker.eu.org
 DOMAIN,1337.abcvg.info
 DOMAIN,admin.52ywp.com
+DOMAIN,announce.augrains.com
 DOMAIN,archive.torrentonline.cc
 DOMAIN,bittorrent-tracker.e-n-c-r-y-p-t.net
 DOMAIN,bt1.archive.org
 DOMAIN,bt2.archive.org
 DOMAIN,discover.curiousfacts.blog
-DOMAIN,edgev.duckdns.org
 DOMAIN,evan.im
 DOMAIN,exodus.desync.com
 DOMAIN,explodie.org
-DOMAIN,hidden.torrentonline.cc
+DOMAIN,freepbx-saltocasa.ddns.net
 DOMAIN,ht.therarbg.to
 DOMAIN,ipv4announce.sktorrent.eu
 DOMAIN,kolankoalastree.newtrackon.co.nz
@@ -60,6 +60,7 @@ DOMAIN,tracker.23794.top
 DOMAIN,tracker.2550505.my
 DOMAIN,tracker.7471.top
 DOMAIN,tracker.aburaya.live
+DOMAIN,tracker.augrains.com
 DOMAIN,tracker.bittor.pw
 DOMAIN,tracker.bluefrog.pw
 DOMAIN,tracker.bunk.im
@@ -79,6 +80,7 @@ DOMAIN,tracker.gcrenwp.top
 DOMAIN,tracker.gmi.gd
 DOMAIN,tracker.ilibr.org
 DOMAIN,tracker.internetwarriors.net
+DOMAIN,tracker.iperson.xyz
 DOMAIN,tracker.ixuexi.click
 DOMAIN,tracker.jdx3.org
 DOMAIN,tracker.kagami.blog
@@ -120,5 +122,6 @@ DOMAIN,tracker2.dler.org
 DOMAIN,tracker2.itzmx.com
 DOMAIN,tracker3.itzmx.com
 DOMAIN,tracker4.itzmx.com
+DOMAIN,utracker.pbh-btn.com
 DOMAIN,whybother.torrentonline.cc
 DOMAIN,www.wareztorrent.com
